@@ -1,0 +1,80 @@
+name: update-interface
+
+# 每周一 03:00 UTC（= 北京时间周一 11:00）自动抓一次；手工也能点一下跑
+# GitHub 会在仓库连续 60 天没有提交时自动停用 scheduled workflow，
+# 所以脚本每次都会写 dist/heartbeat.json，保证每周至少有一个提交（保活）。
+on:
+  schedule:
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+    inputs:
+      check_all:
+        description: "全量体检（逐个测所有入口，不只看第一个成功的）"
+        type: boolean
+        default: false
+  push:
+    paths:
+      - "my.json"
+      - "scripts/**"
+      - ".github/workflows/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-interface
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 抓取 / 校验 / 合并 / 镜像 spider
+        id: build
+        continue-on-error: true          # 退出码 2(源全挂) / 3(内容没变) 不红
+        env:
+          GH_OWNER: ${{ github.repository_owner }}
+          GH_REPO: ${{ github.event.repository.name }}
+          GH_BRANCH: ${{ github.ref_name }}
+          PRIMARY_URL: ${{ vars.PRIMARY_URL }}
+          CHECK_ALL: ${{ inputs.check_all && '1' || '0' }}
+        run: python scripts/fetch.py
+
+      - name: 汇总
+        if: always()
+        run: |
+          {
+            echo "### 接口更新结果"
+            echo "- 结果: \`${{ steps.build.outcome }}\` / changed=\`${{ steps.build.outputs.changed }}\`"
+            [ -f dist/sources.txt ] && echo '```' && cat dist/sources.txt && echo '```'
+            [ -f dist/meta.json ] && echo '```json' && head -c 1200 dist/meta.json && echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 提交
+        if: steps.build.outputs.changed == 'true'
+        run: |
+          git config user.name  "interface-bot"
+          git config user.email "interface-bot@users.noreply.github.com"
+          git add dist
+          if git diff --cached --quiet; then
+            echo "没有实际差异，跳过提交"; exit 0
+          fi
+          git commit -m "chore(data): 接口更新 $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break
+            echo "推送失败，第 $i 次重试"; sleep 5
+          done
+
+      - name: 失败兜底提示
+        if: steps.build.outcome == 'failure'
+        run: |
+          echo "::warning::上游全部不可达或返回异常，已保留上一版 dist/interface.json"

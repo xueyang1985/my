@@ -1,0 +1,76 @@
+{
+  "_readme": [
+    "① sources 里 role=primary 的是主源（摸鱼 5 个入口，内容完全一致，first_ok_only 抓一个就够）",
+    "② role=aggregate 的是公开补充源，站点会按 key 去重合并进来；相对路径(./lib/xx.js)会被自动重写成绝对地址",
+    "③ 外来源里 api 是 csp_XXX 且本配置 jar 不认识的一律丢弃，避免出现点了就黑屏的死站点",
+    "④ enabled=false 可临时停用某个源；base 不填会自动按 url 推导"
+  ],
+  "sources": [
+    {
+      "id": "moyuer-main1",
+      "name": "摸鱼主用一 www.y456y.com",
+      "role": "primary",
+      "url": "https://www.y456y.com/",
+      "enabled": true
+    },
+    {
+      "id": "moyuer-main2",
+      "name": "摸鱼主用二 fish.y456y.com",
+      "role": "primary",
+      "url": "https://fish.y456y.com/",
+      "enabled": true
+    },
+    {
+      "id": "moyuer-bak2",
+      "name": "备用二 我不是.小不点.com",
+      "role": "primary",
+      "url": "https://xn--ihqu10cn4c.xn--ihq545aq7p.com/",
+      "enabled": true
+    },
+    {
+      "id": "moyuer-bak3",
+      "name": "备用三 我不是.摸鱼儿.cc",
+      "role": "primary",
+      "url": "https://xn--ihqu10cn4c.xn--v4q818bf34b.cc/",
+      "enabled": true
+    },
+    {
+      "id": "kstore",
+      "name": "静态镜像 6800.kstore.vip/fish.json",
+      "role": "primary",
+      "url": "https://6800.kstore.vip/fish.json",
+      "enabled": true
+    },
+    {
+      "id": "gao-js",
+      "name": "高天流云 js.json（drpy/路飞 JS 源）",
+      "role": "aggregate",
+      "url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json",
+      "base": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/",
+      "fallback_url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+      "fallback_base": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/",
+      "enabled": true
+    },
+    {
+      "id": "gao-0821",
+      "name": "高天流云 0821.json（采集站）",
+      "role": "aggregate",
+      "url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0821.json",
+      "base": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/",
+      "fallback_url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json",
+      "fallback_base": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/",
+      "enabled": true
+    }
+  ],
+  "options": {
+    "ua": "okhttp/3.12.0",
+    "timeout": 20,
+    "retries": 2,
+    "first_ok_only": true,
+    "mirror_spider": true,
+    "keep_history": 8,
+    "dedupe_by": "key",
+    "aggregate_relrewrite": true,
+    "heartbeat": true
+  }
+}

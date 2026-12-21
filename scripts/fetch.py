@@ -1,0 +1,412 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+摸鱼接口 / TVBox(空壳) 配置镜像 + 聚合脚本  v3
+================================================================
+做的事：
+  1. 按 my.json 拉主源（摸鱼 5 个入口，内容一致 → 抓到一个成功就停）
+  2. 拉公开补充源（role=aggregate），把相对路径 ./lib/xx.js 重写成绝对地址后合并进来
+  3. 外来源里的 csp_XXX 站点，只有本配置 jar 认识的才保留（避免死站点）
+  4. spider jar 镜像进仓库并重算 md5（壳子严格校验 md5）
+  5. 变更检测：内容没变不刷提交；但每次都会更新 heartbeat（防 GitHub 60 天无活动停掉定时任务）
+
+用法：
+  python scripts/fetch.py                 # 正常跑
+  python scripts/fetch.py --dry-run       # 只抓校验，不落盘
+  CHECK_ALL=1 python scripts/fetch.py     # 全量体检：逐个测所有入口
+退出码：0 有更新 / 3 无变化 / 2 源全挂（保留旧版） / 1 配置错误
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import os
+import random
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+import zipfile
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DIST = ROOT / "dist"
+HISTORY = DIST / "history"
+CFG_CANDIDATES = [ROOT / "my.json", ROOT / "sources.json"]
+
+CST = timezone(timedelta(hours=8))
+PATHY = re.compile(r"^[.~/]?[\w./\-%\u4e00-\u9fa5]+\.(js|json|txt|m3u|jar|mjs)$", re.I)
+
+
+def log(msg: str) -> None:
+    print(f"[{datetime.now(CST):%H:%M:%S}] {msg}", flush=True)
+
+
+def gh_output(**kv) -> None:
+    p = os.environ.get("GITHUB_OUTPUT")
+    if not p:
+        return
+    with open(p, "a", encoding="utf-8") as f:
+        for k, v in kv.items():
+            f.write(f"{k}={v}\n")
+
+
+def flag(name: str, default: bool = False) -> bool:
+    return str(os.environ.get(name, "1" if default else "0")).lower() in ("1", "true", "yes", "on")
+
+
+# ---------------------------------------------------------------- HTTP
+def http_get(url: str, ua: str, timeout: int, retries: int, binary: bool = False):
+    last = None
+    for attempt in range(1, retries + 1):
+        req = urllib.request.Request(
+            url,
+            headers={
+                "User-Agent": ua,
+                "Accept": "*/*" if binary else "application/json, text/plain, */*",
+                "Accept-Language": "zh-CN,zh;q=0.9",
+                "Referer": "https://www.y456y.com/",
+            },
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read(), dict(r.headers)
+        except urllib.error.HTTPError as e:
+            last = f"HTTP {e.code}"
+            body = b""
+            try:
+                body = e.read()[:120]
+            except Exception:  # noqa: BLE001
+                pass
+            log(f"  第 {attempt}/{retries} 次失败：{last} {body!r}")
+        except Exception as e:  # noqa: BLE001
+            last = f"{type(e).__name__}: {e}"
+            log(f"  第 {attempt}/{retries} 次失败：{last}")
+        if attempt < retries:
+            time.sleep(min(2 ** attempt + random.random(), 10))
+    raise RuntimeError(f"拉取失败 {url} -> {last}")
+
+
+# ---------------------------------------------------------------- JSON
+def load_json(text: str):
+    """容错解析：允许 // 注释、/* */、尾逗号（不少公开源就是这么写的）"""
+    try:
+        return json.loads(text)
+    except Exception:  # noqa: BLE001
+        t = re.sub(r"^\s*//.*$", "", text, flags=re.M)
+        t = re.sub(r"/\*.*?\*/", "", t, flags=re.S)
+        t = re.sub(r",(\s*[}\]])", r"\1", t)
+        return json.loads(t)
+
+
+def validate(cfg, where: str) -> dict:
+    if not isinstance(cfg, dict):
+        raise ValueError(f"{where}: 顶层不是 JSON 对象")
+    sites = cfg.get("sites")
+    if not isinstance(sites, list) or not sites:
+        raise ValueError(f"{where}: sites 为空")
+    cfg["sites"] = [s for s in sites if isinstance(s, dict) and s.get("key") and s.get("name")]
+    log(f"  ✓ {where}: {len(cfg['sites'])} 个站点")
+    return cfg
+
+
+# ---------------------------------------------------------------- 站内相对路径改写
+def rewrite_paths(site: dict, base: str) -> dict:
+    """把 ./lib/x.js → https://cdn/.../lib/x.js，否则换到别人仓库里就 404"""
+    if not base:
+        return site
+    for field in ("api", "ext", "jar", "logo", "icon"):
+        v = site.get(field)
+        if isinstance(v, str) and v and not v.startswith(("http://", "https://", "csp_", "js:", "py:")):
+            if PATHY.match(v.strip()):
+                site[field] = urllib.parse.urljoin(base, v.strip().lstrip("./") if v.strip().startswith("./") else v.strip())
+    return site
+
+
+# ---------------------------------------------------------------- 拉一个源
+def fetch_source(src: dict, ua: str, timeout: int, retries: int):
+    """返回 (cfg, used_url, used_base)；base 用来解析站内相对路径"""
+    tries = []
+    for u in (src.get("url"), src.get("fallback_url")):
+        if u:
+            tries.append(u)
+    # 反协议兜底：https 挂了试 http，反之亦然
+    for u in list(tries):
+        if u.startswith("https://"):
+            tries.append("http://" + u[8:])
+        elif u.startswith("http://"):
+            tries.append("https://" + u[7:])
+
+    last = None
+    for u in tries:
+        base = src.get("base") if u == src.get("url") else src.get("fallback_base")
+        if not base:
+            base = u.rsplit("/", 1)[0] + "/"
+        try:
+            body, hdrs = http_get(u, ua, timeout, retries)
+            if body.lstrip()[:1] not in (b"{", b"["):
+                raise ValueError(
+                    f"返回的不是 JSON（{len(body)}B, Content-Type={hdrs.get('Content-Type')}）"
+                    f"，多半被 UA 识别或上游回源 503"
+                )
+            cfg = validate(load_json(body.decode("utf-8-sig")), src.get("name", u))
+            return cfg, u, base
+        except Exception as e:  # noqa: BLE001
+            last = e
+            log(f"  ✗ {u} 失败：{e}")
+    raise RuntimeError(str(last))
+
+
+# ---------------------------------------------------------------- 合并
+def merge(primary: dict, others: list[tuple[dict, str]], allowed_csp: set[str]) -> tuple[dict, dict]:
+    out = json.loads(json.dumps(primary))
+    seen_keys = {s.get("key") for s in out["sites"]}
+    seen_names = {str(s.get("name", "")).strip().lower() for s in out["sites"]}
+    stats = {}
+    for cfg, name in others:
+        added = dropped_csp = dropped_dup = 0
+        for s in cfg.get("sites", []):
+            api = str(s.get("api") or "")
+            if api.startswith("csp_") and api not in allowed_csp:
+                dropped_csp += 1
+                continue
+            nm = str(s.get("name", "")).strip().lower()
+            if s.get("key") in seen_keys or nm in seen_names:
+                dropped_dup += 1
+                continue
+            seen_keys.add(s.get("key"))
+            seen_names.add(nm)
+            out["sites"].append(s)
+            added += 1
+        stats[name] = {"added": added, "skip_csp": dropped_csp, "skip_dup": dropped_dup}
+        log(f"  + {name}: 新增 {added}，丢弃 csp 不匹配 {dropped_csp}，重复 {dropped_dup}")
+    return out, stats
+
+
+# ---------------------------------------------------------------- spider 镜像
+def mirror_spider(cfg: dict, ua: str, timeout: int, retries: int) -> dict:
+    raw = str(cfg.get("spider", ""))
+    url = raw.split(";")[0].strip()
+    if not url.startswith("http"):
+        log("spider 不是远程链接，跳过镜像")
+        return cfg
+
+    owner = os.environ.get("GH_OWNER") or "OWNER"
+    repo = os.environ.get("GH_REPO") or "REPO"
+    branch = os.environ.get("GH_BRANCH") or "main"
+    base = os.environ.get("SPIDER_BASE") or f"https://cdn.jsdelivr.net/gh/{owner}/{repo}@{branch}"
+
+    local = DIST / "spider.jar"
+    upstream_md5 = raw.split(";md5;")[-1].strip() if ";md5;" in raw else ""
+    if local.exists() and upstream_md5 and hashlib.md5(local.read_bytes()).hexdigest() == upstream_md5:
+        log(f"spider 未变化（md5 命中缓存 {upstream_md5}），跳过下载")
+        cfg["spider"] = f"{base}/dist/spider.jar;md5;{upstream_md5}"
+        return cfg
+
+    try:
+        data, _ = http_get(url, ua, timeout, retries, binary=True)
+    except Exception as e:  # noqa: BLE001
+        log(f"! spider 下载失败，保留上游原链接：{e}")
+        return cfg
+
+    if len(data) < 20 * 1024:
+        log(f"! spider 体积异常（{len(data)}B），保留上游原链接")
+        return cfg
+
+    DIST.mkdir(parents=True, exist_ok=True)
+    tmp = DIST / "spider.jar"
+    tmp.write_bytes(data)
+    if not zipfile.is_zipfile(tmp):
+        log("! 下载内容不是 zip/jar，丢弃")
+        tmp.unlink(missing_ok=True)
+        return cfg
+
+    md5 = hashlib.md5(data).hexdigest()
+    if upstream_md5 and upstream_md5 != md5:
+        log(f"! md5 与上游声明不一致（上游 {upstream_md5} / 实际 {md5}），以实际值写回")
+    cfg["spider"] = f"{base}/dist/spider.jar;md5;{md5}"
+    log(f"spider 已镜像：{len(data)/1024/1024:.2f} MB, md5={md5}")
+    return cfg
+
+
+# ---------------------------------------------------------------- 主流程
+def find_config() -> Path:
+    for p in CFG_CANDIDATES:
+        if p.exists():
+            return p
+    raise SystemExit("找不到 my.json")
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--config")
+    args = ap.parse_args()
+
+    cfg_path = Path(args.config) if args.config else find_config()
+    conf = json.loads(cfg_path.read_text(encoding="utf-8"))
+    opts = conf.get("options", {})
+
+    ua = os.environ.get("UPSTREAM_UA") or opts.get("ua", "okhttp/3.12.0")
+    timeout = int(opts.get("timeout", 20))
+    retries = int(opts.get("retries", 2))
+    keep = int(opts.get("keep_history", 8))
+    do_mirror = flag("MIRROR_SPIDER", bool(opts.get("mirror_spider", True)))
+    do_rewrite = bool(opts.get("aggregate_relrewrite", True))
+    want_heartbeat = bool(opts.get("heartbeat", True))
+    check_all = flag("CHECK_ALL", False)
+    first_ok_only = flag("FIRST_OK_ONLY", bool(opts.get("first_ok_only", True)))
+
+    sources = conf.get("sources", [])
+    primaries = [s for s in sources if s.get("enabled", True) and s.get("role", "primary") == "primary"]
+    aggregates = [s for s in sources if s.get("enabled", True) and s.get("role") == "aggregate"]
+
+    log(f"配置：{cfg_path.name}（主源 {len(primaries)}，补充源 {len(aggregates)}）")
+
+    # ---- 主源
+    primary = None
+    ok_sources, failed = [], []
+    for src in primaries:
+        if primary is not None and first_ok_only and not check_all:
+            log("首个主源已成功，其余入口当故障池跳过（CHECK_ALL=1 可全量体检）")
+            break
+        log(f"主源 {src.get('name')} <{src.get('url')}>")
+        try:
+            cfg, used, _ = fetch_source(src, ua, timeout, retries)
+            ok_sources.append({"id": src.get("id"), "name": src.get("name"), "url": used, "sites": len(cfg["sites"]), "role": "primary"})
+            if primary is None:
+                primary = cfg
+        except Exception as e:  # noqa: BLE001
+            failed.append({"id": src.get("id"), "url": src.get("url"), "error": str(e)})
+
+    if primary is None:
+        log("所有主源都失败，保留上一次的 dist/ 产物不动")
+        gh_output(changed="false", ok="false")
+        return 2
+
+    # ---- 补充源（聚合）
+    others = []
+    for src in aggregates:
+        log(f"补充源 {src.get('name')} <{src.get('url')}>")
+        try:
+            cfg, used, base = fetch_source(src, ua, timeout, retries)
+            if do_rewrite:
+                cfg["sites"] = [rewrite_paths(s, base) for s in cfg["sites"]]
+            others.append((cfg, src.get("name", used)))
+            ok_sources.append({"id": src.get("id"), "name": src.get("name"), "url": used, "sites": len(cfg["sites"]), "role": "aggregate"})
+        except Exception as e:  # noqa: BLE001
+            log(f"  ✗ {src.get('name')} 失败：{e}")
+            failed.append({"id": src.get("id"), "url": src.get("url"), "error": str(e)})
+
+    allowed_csp = {s.get("api") for s in primary["sites"] if str(s.get("api", "")).startswith("csp_")}
+    out, merge_stats = merge(primary, others, allowed_csp)
+    log(f"聚合结果：{len(primary['sites'])} → {len(out['sites'])} 个站点")
+
+    if do_mirror and not args.dry_run:
+        out = mirror_spider(out, ua, timeout, retries)
+
+    payload = json.dumps(out, ensure_ascii=False, indent=1)
+    sha = hashlib.sha256(payload.encode("utf-8")).hexdigest()
+    now = datetime.now(CST)
+
+    meta_path = DIST / "meta.json"
+    old_meta = {}
+    if meta_path.exists():
+        try:
+            old_meta = json.loads(meta_path.read_text(encoding="utf-8"))
+        except Exception:  # noqa: BLE001
+            old_meta = {}
+    changed = old_meta.get("sha256") != sha
+
+    direct = [u for u in [
+        os.environ.get("PRIMARY_URL", ""),
+        f"https://cdn.jsdelivr.net/gh/{os.environ.get('GH_OWNER','OWNER')}/{os.environ.get('GH_REPO','REPO')}@{os.environ.get('GH_BRANCH','main')}/dist/interface.json",
+        f"https://raw.githubusercontent.com/{os.environ.get('GH_OWNER','OWNER')}/{os.environ.get('GH_REPO','REPO')}/{os.environ.get('GH_BRANCH','main')}/dist/interface.json",
+    ] if u]
+
+    meta = {
+        "updated_at": now.strftime("%Y-%m-%dT%H:%M:%S%z"),
+        "version": int(old_meta.get("version", 0)) + (1 if changed else 0),
+        "sha256": sha,
+        "sites_total": len(out["sites"]),
+        "sites_primary": len(primary["sites"]),
+        "spider": out.get("spider", ""),
+        "spider_md5": out.get("spider", "").split(";md5;")[-1] if ";md5;" in out.get("spider", "") else "",
+        "merge": merge_stats,
+        "sources_ok": ok_sources,
+        "sources_failed": failed,
+        "direct_urls": direct,
+    }
+
+    if args.dry_run:
+        log(f"dry-run：{len(out['sites'])} 站点，sha256={sha[:16]}…，changed={changed}")
+        return 0 if changed else 3
+
+    DIST.mkdir(parents=True, exist_ok=True)
+    HISTORY.mkdir(parents=True, exist_ok=True)
+
+    if changed:
+        text = payload + "\n"
+        (DIST / "interface.json").write_text(text, encoding="utf-8")
+        (DIST / "last-good.json").write_text(text, encoding="utf-8")
+        (HISTORY / f"{now:%Y%m%d-%H%M}.json").write_text(text, encoding="utf-8")
+        olds = sorted(HISTORY.glob("*.json"))
+        if len(olds) > keep:
+            for p in olds[:-keep]:
+                p.unlink(missing_ok=True)
+        log(f"已写入 dist/interface.json（v{meta['version']}，{len(out['sites'])} 站点）")
+    else:
+        log("接口内容无变化，跳过写 interface.json")
+
+    meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+    # 心跳：确保仓库每周都有一次提交，规避 GitHub「60 天无活动停用 scheduled workflow」
+    hb_changed = False
+    if want_heartbeat:
+        hb_path = DIST / "heartbeat.json"
+        today = now.strftime("%Y-%m-%d")
+        old = {}
+        if hb_path.exists():
+            try:
+                old = json.loads(hb_path.read_text(encoding="utf-8"))
+            except Exception:  # noqa: BLE001
+                old = {}
+        hb_changed = old.get("date") != today
+        hb_path.write_text(
+            json.dumps(
+                {
+                    "date": today,
+                    "updated_at": now.strftime("%Y-%m-%dT%H:%M:%S%z"),
+                    "version": meta["version"],
+                    "sites": len(out["sites"]),
+                    "note": "每周自动写一次，防止 GitHub 因仓库长期无提交停用定时任务",
+                },
+                ensure_ascii=False,
+                indent=1,
+            ) + "\n",
+            encoding="utf-8",
+        )
+
+    (DIST / "sources.txt").write_text(
+        "上游源状态（" + now.strftime("%Y-%m-%d %H:%M") + "）\n"
+        + "\n".join([f"OK   [{s['role']}] {s['name']}: {s['url']} ({s['sites']} 站点)" for s in ok_sources]
+                    + [f"FAIL {s['url']}: {s['error'][:90]}" for s in failed])
+        + f"\n\n合并明细：\n" + "\n".join(
+            f"  {k}: +{v['added']} 新增 / -{v['skip_csp']} csp不匹配 / -{v['skip_dup']} 重复"
+            for k, v in merge_stats.items()
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+
+    gh_output(changed="true" if (changed or hb_changed) else "false", ok="true")
+    return 0 if (changed or hb_changed) else 3
+
+
+if __name__ == "__main__":
+    sys.exit(main())

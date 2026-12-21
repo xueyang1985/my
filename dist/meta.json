@@ -1,0 +1,49 @@
+{
+ "updated_at": "2026-12-21T13:15:14+0800",
+ "version": 3,
+ "sha256": "bbb4ad2345067e237569792a95d4f08b8e9a885b6394d475a05b55f0eb7ab708",
+ "sites_total": 349,
+ "sites_primary": 101,
+ "spider": "https://cdn.jsdelivr.net/gh/xueyang1985/my@main/dist/spider.jar;md5;322eb74e7c0bb9d768e690f13ece6af1",
+ "spider_md5": "322eb74e7c0bb9d768e690f13ece6af1",
+ "merge": {
+  "高天流云 js.json（drpy/路飞 JS 源）": {
+   "added": 228,
+   "skip_csp": 65,
+   "skip_dup": 5
+  },
+  "高天流云 0821.json（采集站）": {
+   "added": 20,
+   "skip_csp": 32,
+   "skip_dup": 34
+  }
+ },
+ "sources_ok": [
+  {
+   "id": "moyuer-main1",
+   "name": "摸鱼主用一 www.y456y.com",
+   "url": "https://www.y456y.com/",
+   "sites": 101,
+   "role": "primary"
+  },
+  {
+   "id": "gao-js",
+   "name": "高天流云 js.json（drpy/路飞 JS 源）",
+   "url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json",
+   "sites": 298,
+   "role": "aggregate"
+  },
+  {
+   "id": "gao-0821",
+   "name": "高天流云 0821.json（采集站）",
+   "url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0821.json",
+   "sites": 86,
+   "role": "aggregate"
+  }
+ ],
+ "sources_failed": [],
+ "direct_urls": [
+  "https://cdn.jsdelivr.net/gh/xueyang1985/my@main/dist/interface.json",
+  "https://raw.githubusercontent.com/xueyang1985/my/main/dist/interface.json"
+ ]
+}
