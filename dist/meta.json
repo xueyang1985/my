@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-21T13:15:14+0800",
- "version": 3,
- "sha256": "bbb4ad2345067e237569792a95d4f08b8e9a885b6394d475a05b55f0eb7ab708",
+ "updated_at": "2026-12-21T13:18:14+0800",
+ "version": 4,
+ "sha256": "9cfa19a9f01488a7c6793ac1910b2e2b867fedb489342343dab5601674a10ebe",
  "sites_total": 349,
  "sites_primary": 101,
- "spider": "https://cdn.jsdelivr.net/gh/xueyang1985/my@main/dist/spider.jar;md5;322eb74e7c0bb9d768e690f13ece6af1",
+ "spider": "https://xueyang1985.github.io/my/dist/spider.jar;md5;322eb74e7c0bb9d768e690f13ece6af1",
  "spider_md5": "322eb74e7c0bb9d768e690f13ece6af1",
  "merge": {
   "高天流云 js.json（drpy/路飞 JS 源）": {
@@ -43,6 +43,7 @@
  ],
  "sources_failed": [],
  "direct_urls": [
+  "https://xueyang1985.github.io/my/dist/interface.json",
   "https://cdn.jsdelivr.net/gh/xueyang1985/my@main/dist/interface.json",
   "https://raw.githubusercontent.com/xueyang1985/my/main/dist/interface.json"
  ]

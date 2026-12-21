@@ -71,6 +71,7 @@
     "keep_history": 8,
     "dedupe_by": "key",
     "aggregate_relrewrite": true,
-    "heartbeat": true
+    "heartbeat": true,
+    "spider_base": "https://xueyang1985.github.io/my"
   }
 }

@@ -40,7 +40,7 @@ jobs:
 
       - name: 抓取 / 校验 / 合并 / 镜像 spider
         id: build
-        continue-on-error: true          # 退出码 2(源全挂) / 3(内容没变) 不红
+        continue-on-error: true          # 只有退出码 2（主源全挂）才会走到失败兜底
         env:
           GH_OWNER: ${{ github.repository_owner }}
           GH_REPO: ${{ github.event.repository.name }}
@@ -77,4 +77,4 @@ jobs:
       - name: 失败兜底提示
         if: steps.build.outcome == 'failure'
         run: |
-          echo "::warning::上游全部不可达或返回异常，已保留上一版 dist/interface.json"
+          echo "::warning::主源全部不可达或返回异常（退出码 2），已保留上一版 dist/ 产物，接口仍然可用"

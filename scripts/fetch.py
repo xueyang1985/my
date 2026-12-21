@@ -14,7 +14,7 @@
   python scripts/fetch.py                 # 正常跑
   python scripts/fetch.py --dry-run       # 只抓校验，不落盘
   CHECK_ALL=1 python scripts/fetch.py     # 全量体检：逐个测所有入口
-退出码：0 有更新 / 3 无变化 / 2 源全挂（保留旧版） / 1 配置错误
+退出码：0 正常（有更新或无变化，看 changed 输出） / 2 主源全挂（保留旧版，workflow 只给 warning） / 1 配置错误
 """
 
 from __future__ import annotations
@@ -252,6 +252,10 @@ def main() -> int:
     conf = json.loads(cfg_path.read_text(encoding="utf-8"))
     opts = conf.get("options", {})
 
+    # spider 的托管基址：jsDelivr 会 403 掉 .jar（实测），所以 jar 走 GitHub Pages
+    if opts.get("spider_base") and not os.environ.get("SPIDER_BASE"):
+        os.environ["SPIDER_BASE"] = str(opts["spider_base"]).rstrip("/")
+
     ua = os.environ.get("UPSTREAM_UA") or opts.get("ua", "okhttp/3.12.0")
     timeout = int(opts.get("timeout", 20))
     retries = int(opts.get("retries", 2))
@@ -325,6 +329,7 @@ def main() -> int:
 
     direct = [u for u in [
         os.environ.get("PRIMARY_URL", ""),
+        (str(opts.get("spider_base", "")).rstrip("/") + "/dist/interface.json") if opts.get("spider_base") else "",
         f"https://cdn.jsdelivr.net/gh/{os.environ.get('GH_OWNER','OWNER')}/{os.environ.get('GH_REPO','REPO')}@{os.environ.get('GH_BRANCH','main')}/dist/interface.json",
         f"https://raw.githubusercontent.com/{os.environ.get('GH_OWNER','OWNER')}/{os.environ.get('GH_REPO','REPO')}/{os.environ.get('GH_BRANCH','main')}/dist/interface.json",
     ] if u]
@@ -345,7 +350,7 @@ def main() -> int:
 
     if args.dry_run:
         log(f"dry-run：{len(out['sites'])} 站点，sha256={sha[:16]}…，changed={changed}")
-        return 0 if changed else 3
+        return 0
 
     DIST.mkdir(parents=True, exist_ok=True)
     HISTORY.mkdir(parents=True, exist_ok=True)
@@ -405,7 +410,8 @@ def main() -> int:
     )
 
     gh_output(changed="true" if (changed or hb_changed) else "false", ok="true")
-    return 0 if (changed or hb_changed) else 3
+    log(f"完成：sites={len(out['sites'])}，接口{'有' if changed else '无'}变化，心跳{'已刷新' if hb_changed else '未变'}，commit={'需要' if (changed or hb_changed) else '不需要'}")
+    return 0
 
 
 if __name__ == "__main__":

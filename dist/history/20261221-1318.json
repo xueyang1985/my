@@ -1,0 +1,3519 @@
+{
+ "spider": "https://xueyang1985.github.io/my/dist/spider.jar;md5;322eb74e7c0bb9d768e690f13ece6af1",
+ "logo": "https://modelscope-resouces.oss-cn-zhangjiakou.aliyuncs.com/avatar%2Ff5309172-1af6-4c4f-a1c5-a4773a1cc718.gif",
+ "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
+ "danmaku": "http://127.0.0.1:5266/danmu/webhtv?name={name}&episode={episode}",
+ "sites": [
+  {
+   "key": "Douban",
+   "name": "🌕️┆片单┆精选",
+   "type": 3,
+   "api": "csp_PianDan",
+   "searchable": 1,
+   "indexs": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": {
+    "home": {
+     "douban": "https://tc-new.z.wiki/autoupload/k2fxc/20260918/r68R/douban.json",
+     "tmdb": "https://tc-new.z.wiki/autoupload/k2fxc/20260918/yAKC/tmdb.json"
+    }
+   }
+  },
+  {
+   "key": "YGP",
+   "name": "🔔┆新片┆预告",
+   "type": 3,
+   "api": "csp_YGP",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "FishConfig",
+   "name": "🍼┆设置┆中心",
+   "type": 3,
+   "api": "csp_FishConfig"
+  },
+  {
+   "key": "Local",
+   "name": "📁┆文件┆浏览",
+   "type": 3,
+   "api": "csp_Local",
+   "searchable": 0,
+   "changeable": 0,
+   "indexs": 0,
+   "style": {
+    "type": "list"
+   },
+   "ext": "https://tc-new.z.wiki/autoupload/k2fxc/20260918/VbeD/share.json"
+  },
+  {
+   "key": "ALLLive",
+   "name": "🌟┆星河┆共影",
+   "type": 3,
+   "api": "csp_ALLLive",
+   "searchable": 1
+  },
+  {
+   "key": "bili",
+   "name": "🎨┆笔触┆琉璃",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 1,
+   "quickSearch": 1,
+   "ext": {
+    "cookie": ""
+   }
+  },
+  {
+   "key": "FishPs",
+   "name": "🐟┆鱼鱼┆盘搜",
+   "type": 3,
+   "api": "csp_FishPs",
+   "searchable": 1,
+   "filterable": 0
+  },
+  {
+   "key": "HonHon",
+   "name": "🍅┆红红┆短剧",
+   "type": 3,
+   "api": "csp_HonHon",
+   "searchable": 1,
+   "quickSearch": 1,
+   "genre": "shortdrama",
+   "filterable": 1,
+   "changeable": 0,
+   "ext": {
+    "host": "https://honhon.wya6.com",
+    "quality": "1080p"
+   }
+  },
+  {
+   "key": "Wogg",
+   "name": "👽️┆玩偶┆4K",
+   "type": 3,
+   "api": "csp_Wogg",
+   "searchable": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "ext": {
+    "site": [
+     "https://wogg.xxooo.cf",
+     "https://woggpan.888484.xyz",
+     "https://www.wogg.live",
+     "http://woggpan.xxooo.cf"
+    ],
+    "filter": "https://tc-new.z.wiki/autoupload/iYHTWVx6T8RrCmqdGD6MOdiO_OyvX7mIgxFBfDMDErs/20260320/oOf4/wogg.json"
+   }
+  },
+  {
+   "key": "FishMuou",
+   "name": "🪵┆木偶┆4K",
+   "type": 3,
+   "api": "csp_FishCloud",
+   "searchable": 1,
+   "ext": {
+    "site": [
+     "https://www.muoua.top",
+     "https://333.333291.xyz",
+     "https://666.666291.xyz"
+    ]
+   }
+  },
+  {
+   "key": "泡沫",
+   "name": "🫧┆泡沫┆4K",
+   "type": 3,
+   "api": "csp_Pomo",
+   "searchable": 1,
+   "quickSearch": 1,
+   "ext": {
+    "site": [
+     "https://pomo.mom",
+     "https://pomo4k.mom",
+     "https://www.omo1.cc",
+     "https://www.omo2.cc",
+     "https://www.omo3.cc"
+    ]
+   }
+  },
+  {
+   "key": "bl",
+   "name": "🤪┆摆烂┆4K",
+   "type": 3,
+   "api": "csp_App88",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "AUOyHczQGonJ7u/J/cvTCvsBAi753PRmFiI1cXlwtuB98gse5gpTrl8S5rVYHbc2HLrl2b96Sbj04stmBrgYp2OjQl88wEnxryLqTgVxayX9stW6PWJGFAueGwszvL5raw=="
+  },
+  {
+   "key": "jz",
+   "name": "🍵┆煮雪┆4K",
+   "type": 3,
+   "api": "csp_App88",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "AdyiHfVZW5vz2z3fgTpQqZQxKLABbV63fZpTNnaOMLQ8PGMQLPhZLCroEVPN/6q0QSumdSQDTSQdm2LZvSvynFk="
+  },
+  {
+   "key": "hy",
+   "name": "🌼┆棠梨┆4K",
+   "type": 3,
+   "api": "csp_App88",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "ARjweoCpjUIdBrykiwKSk8EgbY6pI0i+aDamuMHwrNvJ6IFRFLV1XBJULfs5pz0mzmK4RRrBWtPZIWmNBhEkxIA="
+  },
+  {
+   "key": "KaiFan",
+   "name": "🍚┆开饭┆4K",
+   "type": 3,
+   "api": "csp_KaiFan",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "Ae2KaGrZp917fFdgK7DzmPkO0EuptK+x3AX/duxxQa6iuJ4owFap9l0XsV+q7Vbt1cP2vPtslYM/g18oWS6OmpI="
+  },
+  {
+   "key": "huisong",
+   "name": "🌫┆灰松┆4K",
+   "type": 3,
+   "api": "csp_HuiSong",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "XieHui",
+   "name": "🫖┆歇会┆4K",
+   "type": 3,
+   "api": "csp_XieHui",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "ATxbvQIU3NkZ30aF9SQEG36bGExaSyFwFQgTC5FdpK3byvDS6nJQVVVaqgRCbqoinkQVBxlvxOxS8lSqpPmfgYU="
+  },
+  {
+   "key": "shangtou",
+   "name": "🫠┆上头┆4K",
+   "type": 3,
+   "api": "csp_ShangTou",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "AS6CG3e6+PZDJZA3K9cL6qsYWi0cvd2RNJE59TbwNwF89iOAP9GnrS3A9hNRtjegGX64hy4JbRXrJSmx2hnMhxlQEu1IvvMnlNR+wYD26b22"
+  },
+  {
+   "key": "TangPing",
+   "name": "🛋️┆躺平┆4K",
+   "type": 3,
+   "api": "csp_TangPing",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "AWDhbWz6wW1X+XkZpL+oN0gooD6VYUohq7+32PfM0JXQQala3fUGH4UADEGrckRqPZRqsn7Sh79MVhn/eRT0S9I="
+  },
+  {
+   "key": "LaiChuang",
+   "name": "🛏️┆赖床┆4K",
+   "type": 3,
+   "api": "csp_LaiChuang",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "AcRMLOkbSszFZcbXtk/8kcAiTOVDGD2UxZDfACqNidMMREoLgJlpkQZbmZ6jlyAL/bX6XyPbzNDgakv2QTO9ZRQ="
+  },
+  {
+   "key": "bandeng",
+   "name": "🪑┆板凳┆4K",
+   "type": 3,
+   "api": "csp_BanDeng",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "AR02ylZN5Zg4+wZ9ozf4TY9gYIlRulspRpnMOL7IjuBteF28B2fs/k96HiraTmA+Cr0JzK16OwuwVW+wfoyviMo="
+  },
+  {
+   "key": "xiaozuo",
+   "name": "🍃┆等风┆4K",
+   "type": 3,
+   "api": "csp_DengFeng",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "AVFajDdoXBlHfCE8c4buB6vfUJ0r4ldjBpDb2ZBvOtkiMtYb0vN24/JsLIpwY2PYGxQOWTUQea5b3mhnbMJmAoQ="
+  },
+  {
+   "key": "KanJu",
+   "name": "🎬┆流映┆4K",
+   "type": 3,
+   "api": "csp_KanJu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "ext": {
+    "site": "https://kanju.ai",
+    "playname": "ly"
+   }
+  },
+  {
+   "key": "夜猫",
+   "name": "🦉┆夜猫┆4K",
+   "type": 3,
+   "api": "csp_App88",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 0,
+   "ext": "AWS/L1k8iPiAzdRKKQb6us+q6QUJMN3e6g3yAUtrmO9OCmVNl1aJ32XDM/xwkS4dDoq+H7veui8C/5ngJ4v/uQMmJ4+VcZQ7a1DSgF4LkdN/"
+  },
+  {
+   "key": "拼图",
+   "name": "🧩┆拼图┆4K",
+   "type": 3,
+   "api": "csp_NiuLai",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 0,
+   "ext": "AU5j98LuGTTk/miqU53XOVxR+mb0VqtIjtdq2ciqFlsI8wNVK74CL3RY5XttZtFjfG8BLN2mIQYw7Y53j0D0fZTSisVAFf0yEusNniGto062"
+  },
+  {
+   "key": "嗑剧",
+   "name": "🍿┆嗑剧┆4K",
+   "type": 3,
+   "api": "csp_NiuLai",
+   "searchable": 1,
+   "filterable": 1,
+   "changeable": 0,
+   "ext": "AZBoM77+RGJmbpxUEbgaZZyGV1wB+tNpE6BB5X235zokQKOVzoS2fwYe6Itt5kQh1cdQtU7GDcur9XBtEdU9IgGtU2IOUx3MMpFbegjzQVqn"
+  },
+  {
+   "key": "凝光",
+   "name": "✨┆凝光┆4K",
+   "type": 3,
+   "api": "csp_NiuLai",
+   "searchable": 1,
+   "filterable": 1,
+   "changeable": 0,
+   "ext": "ATAbXJB1jetzuf6LLL3U/6rkkLeXB/R13wZHyAZpDHFL8K1E1VSV3g2x+Soh1fqbQvkJF+7No+FcJtn8RcQOqgIwheOyXdRlJwXxMrO+wBv7qQlqmnbJiylTm1EEzBjzTg=="
+  },
+  {
+   "key": "长泽",
+   "name": "🏞️┆长泽┆4K",
+   "type": 3,
+   "api": "csp_App88",
+   "ext": "AYjLijq6Iw9TrjQJi8/j1v+YBlyQabeiQYaXQjXIt1GkL5GqD6f6QX5fnqkA9Pll6qTG2FV20Z61zeiptzlH00/BgT9JYup7LnRwg5rsfvad"
+  },
+  {
+   "key": "云岫",
+   "name": "⛰️┆云岫┆4K",
+   "type": 3,
+   "api": "csp_NiuLai",
+   "searchable": 1,
+   "filterable": 1,
+   "changeable": 0,
+   "ext": "AbUdOHO0/FwNUT1oLFDxkg8em5u5vecnExPH0oxblPs7gYcb/wP7HhYlw6t/I3GADr+9DMVOy2SGCU9q6VRZgG2IdL2F4qgbFBKPnemv9pu4"
+  },
+  {
+   "key": "fishhxq",
+   "name": "💃┆韩圈┆影视",
+   "type": 3,
+   "api": "csp_FishHxq",
+   "searchable": 1,
+   "ext": "AfEuiKVYhFJoZfX14qKZ6B/GuVuuG1J+2u0TrTgQMlT+T6fw+zkIdP0NTr6BT3Oa5aQs8EIbxPwjpG7UH/U75WM="
+  },
+  {
+   "key": "Kan360",
+   "name": "🫐┆三六┆影视",
+   "type": 3,
+   "api": "csp_Kan360",
+   "searchable": 1,
+   "filterable": 1,
+   "ext": {
+    "filter": "https://tc-new.z.wiki/autoupload/k2fxc/20260918/8aF9/360.json",
+    "fishjx": [
+     "https://jx.xmflv.com/?url="
+    ]
+   }
+  },
+  {
+   "key": "huahuo",
+   "name": "🎆┆花火┆APP",
+   "type": 3,
+   "api": "csp_HuaHuo",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "liubai",
+   "name": "📄┆留白┆APP",
+   "type": 3,
+   "api": "csp_LiuBai",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "Rebo",
+   "name": "🍓┆热播┆APP",
+   "type": 3,
+   "api": "csp_AppRJ",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "ext": {
+    "url": "http://v.rbotv.cn"
+   }
+  },
+  {
+   "key": "竹隐",
+   "name": "🎋┆竹隐┆APP",
+   "type": 3,
+   "api": "csp_NiuLai",
+   "searchable": 1,
+   "filterable": 1,
+   "changeable": 0,
+   "ext": "AZ7Ll/riXRGqgJdFQwV+GO9Mkqj3hqiIjPLOT5VHjMU3rKKlcCCkkMXQULua8dpaVClWXq7E2CO+AmW3iuVns+yNtDxSSD2FsrH/xuqFrlAE"
+  },
+  {
+   "key": "玉阶",
+   "name": "🏛️┆玉阶┆APP",
+   "type": 3,
+   "api": "csp_NiuLai",
+   "searchable": 1,
+   "filterable": 1,
+   "changeable": 0,
+   "ext": "Aa79cijJowIaFVQERW5SI4esN9GLmtF8rIBjYAgn8OeCP4d4aa13d9jyYU1tTOa1DG26nWRaZEFp/MBIXv7PUWfLCjmpj63FztlOGAo0oudr"
+  },
+  {
+   "key": "香篆",
+   "name": "🪔┆香篆┆APP",
+   "type": 3,
+   "api": "csp_NiuLai",
+   "searchable": 1,
+   "filterable": 1,
+   "changeable": 0,
+   "ext": "ARuAiiQmlRphg5NApJnkqHw58p86qQ0aXTjC5uOW+McxGZfo5+FD++Vlf3vI4T3xdWeVBCdu1jAC75f1/ZBLa19hhci7L4q55+TQK/ZYDpdqKu4PeZer68FAnqHWulqS/g=="
+  },
+  {
+   "key": "疏影",
+   "name": "🌺┆疏影┆APP",
+   "api": "csp_AppUn",
+   "type": 3,
+   "ext": "AeTkKgo1oCBg71QMfUfz8HmrTezVeMpXRFQWMbcVYKH2+2mM5e6fTn2yfspwpwJ3s/Kp8ydFdaElpQm+C8mbI4/C3EuxwGJWFOfkxZeMwQcq"
+  },
+  {
+   "key": "枕霜",
+   "name": "❄️┆枕霜┆APP",
+   "api": "csp_AppUn",
+   "type": 3,
+   "ext": "AeASErCSJMOF0Xw9PHcqtmQvxLPeMiNHsgYcOpoJv+QPkoHD5GuWi8qUxUoUCl2NSqJbO6K8lTKZy/cndbjKkRS76f938JemWIYW4wTrTb19"
+  },
+  {
+   "key": "南枝",
+   "name": "🌳┆南枝┆APP",
+   "api": "csp_AppUn",
+   "type": 3,
+   "ext": "AaV0cLMnU3HGZSme6WEChgCcRAduqLBXL70S/3d2CZU7Uodoldwt2LltPu5o9PW6OKS54EBz+1sKgNT27As8dz+m9Udp1BtYutGCiUzBnoh8"
+  },
+  {
+   "key": "沐辞",
+   "name": "💧┆沐辞┆APP",
+   "api": "csp_AppUn",
+   "type": 3,
+   "ext": "AZ+y7bFHCW6D6K/XNnZMxwLeiZcDWfkf/sjHjlUMzm47lBlSHZSwhdsor6Pv8hII3qCBjkl3aGbCmzxR5evblfqYmz2yEdUkva2HLPWGwUf0"
+  },
+  {
+   "key": "Libvio",
+   "name": "📺┆立播┆4K",
+   "type": 3,
+   "api": "csp_Libvio",
+   "searchable": 1,
+   "changeable": 1,
+   "ext": {
+    "site": [
+     "https://libviofabu.com",
+     "https://libvio.app",
+     "https://libfabu.com",
+     "https://libviogroup.github.io"
+    ]
+   }
+  },
+  {
+   "key": "KZN",
+   "name": "😋┆指南┆4K",
+   "type": 3,
+   "api": "csp_KZN",
+   "searchable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "SeedHub",
+   "name": "🌱┆Seed┆4K",
+   "type": 3,
+   "api": "csp_SeedHub",
+   "searchable": 1,
+   "ext": {
+    "site": [
+     "https://seedog.cc",
+     "https://seeduck.cc",
+     "https://hubdog.cc"
+    ]
+   }
+  },
+  {
+   "key": "PanWebShare123",
+   "name": "😎┆123┆4K",
+   "type": 3,
+   "api": "csp_PanWebShare123",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "style": {
+    "type": "list",
+    "ratio": 1.433
+   },
+   "ext": {
+    "site": [
+     "https://123panfx.com",
+     "https://pan1.me"
+    ],
+    "cookie": ""
+   }
+  },
+  {
+   "key": "PanWebShareGuangYa",
+   "name": "😉┆光鸭┆4K",
+   "type": 3,
+   "api": "csp_PanWebShareGuangYa",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "style": {
+    "type": "list",
+    "ratio": 1.433
+   },
+   "ext": {
+    "site": [
+     "https://www.guangya.net"
+    ],
+    "cookie": ""
+   }
+  },
+  {
+   "key": "Yidong4K",
+   "name": "📶┆移动┆4K",
+   "type": 3,
+   "api": "csp_Yidong4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "changeable": 1
+  },
+  {
+   "key": "WoNiu",
+   "name": "🐌┆蜗牛┆4K",
+   "type": 3,
+   "api": "csp_WoNiu",
+   "searchable": 1,
+   "changeable": 1,
+   "ext": {
+    "site": "https://wn4k.com/"
+   }
+  },
+  {
+   "key": "Qiwei",
+   "name": "🌈┆七味┆4K",
+   "type": 3,
+   "api": "csp_Qiwei",
+   "searchable": 1,
+   "filterable": 0,
+   "ext": {
+    "site": [
+     "https://www.qwnull.com",
+     "https://www.qwmkv.com",
+     "https://www.qwfilm.com",
+     "https://www.qnmp4.com",
+     "https://www.qnnull.com",
+     "https://www.qnhot.com",
+     "https://www.qncool.com"
+    ]
+   }
+  },
+  {
+   "key": "gying",
+   "name": "👀┆观影┆4K",
+   "type": 3,
+   "api": "csp_Gying",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": {
+    "cookie": "",
+    "site": [
+     "https://www.教父.com",
+     "https://www.星际穿越.com",
+     "https://www.楚门的世界.com",
+     "https://www.泰坦尼克号.com",
+     "https://www.盗梦空间.com",
+     "https://www.肖申克的救赎.com",
+     "https://www.阿甘正传.com",
+     "https://www.黑客帝国.com"
+    ]
+   }
+  },
+  {
+   "key": "FishDuoduo",
+   "name": "🍀┆多多┆4K",
+   "type": 3,
+   "api": "csp_FishCloud",
+   "searchable": 1,
+   "ext": {
+    "site": [
+     "https://tv.yydsys.top",
+     "https://tv.yydsys.cc",
+     "https://tv.214521.xyz"
+    ]
+   }
+  },
+  {
+   "key": "Fishhuajuan",
+   "name": "🌸┆花卷┆4K",
+   "type": 3,
+   "api": "csp_FishCloud",
+   "searchable": 1,
+   "ext": {
+    "site": [
+     "https://www.hjzhencai.top",
+     "https://www.huanjuanwp.shop"
+    ]
+   }
+  },
+  {
+   "key": "FishHuban",
+   "name": "🐅┆虎斑┆4K",
+   "type": 3,
+   "api": "csp_FishCloud",
+   "searchable": 1,
+   "ext": {
+    "site": [
+     "http://xhban.xyz",
+     "http://38.76.197.172:16969"
+    ]
+   }
+  },
+  {
+   "key": "Fishshayang",
+   "name": "🤭┆傻样┆4K",
+   "type": 3,
+   "api": "csp_FishCloud",
+   "searchable": 1,
+   "ext": {
+    "site": [
+     "http://xsayang.fun",
+     "http://38.76.197.172:12521"
+    ]
+   }
+  },
+  {
+   "key": "Fishgege",
+   "name": "💫┆八零┆4K",
+   "type": 3,
+   "api": "csp_FishCloud",
+   "searchable": 1,
+   "ext": {
+    "site": [
+     "https://woog.nxog.eu.org",
+     "https://ogkk.nxog.eu.org",
+     "https://woog.430520.xyz"
+    ]
+   }
+  },
+  {
+   "key": "ShuangXing",
+   "name": "🌟┆双星┆4K",
+   "type": 3,
+   "api": "csp_ShuangXing",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "style": {
+    "type": "list",
+    "ratio": 1.433
+   }
+  },
+  {
+   "key": "DianYingYunJi",
+   "name": "☁️┆云集┆4K",
+   "type": 3,
+   "api": "csp_DianYingYunJi",
+   "searchable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "VideoX",
+   "name": "📺┆小北┆云视",
+   "type": 3,
+   "api": "csp_VideoX",
+   "searchable": 1,
+   "changeable": 1,
+   "filterable": 1
+  },
+  {
+   "key": "Wwys",
+   "name": "🍙┆糯米┆影视",
+   "type": 3,
+   "api": "csp_Wwys",
+   "searchable": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "ext": "https://vip.wwgz.cn:5200"
+  },
+  {
+   "key": "CZ",
+   "name": "🏭┆厂长┆影视",
+   "type": 3,
+   "api": "csp_CZ",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "ext": {
+    "cookie": "",
+    "username": "",
+    "password": "",
+    "site": [
+     "https://www.cz4k.com",
+     "https://czzy.top",
+     "https://www.4kcz.com"
+    ]
+   }
+  },
+  {
+   "key": "wencai",
+   "name": "✏️┆文才┆影视",
+   "type": 3,
+   "api": "csp_WenCai",
+   "searchable": 1,
+   "ext": "https://www.tjrongze.com,https://y2s52n7.com,https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.jiabaide.cn"
+  },
+  {
+   "key": "Guazi",
+   "name": "🍉┆瓜子┆影视",
+   "type": 3,
+   "api": "csp_Guazi",
+   "searchable": 1,
+   "ext": {
+    "site": [
+     "https://sdapi.wjwyms.com",
+     "https://apinew.uozvr.com",
+     "https://apinew.qksov.com",
+     "https://apinew.qwepe.com"
+    ]
+   }
+  },
+  {
+   "key": "TvDy",
+   "name": "👼┆天堂┆影视",
+   "type": 3,
+   "api": "csp_TvDy",
+   "searchable": 1,
+   "filterable": 1
+  },
+  {
+   "key": "SaoHuo",
+   "name": "🌶️┆骚火┆影视",
+   "type": 3,
+   "api": "csp_SaoHuo",
+   "searchable": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "ext": "https://shdy5.us"
+  },
+  {
+   "key": "Duboku",
+   "name": "🎯┆独播┆影视",
+   "type": 3,
+   "api": "csp_Duboku",
+   "searchable": 1,
+   "filterable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "DJHub",
+   "name": "🎭┆短剧┆聚合",
+   "type": 3,
+   "api": "csp_DJHub",
+   "searchable": 1,
+   "quickSearch": 1,
+   "genre": "shortdrama",
+   "filterable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "AppGhg_ghg",
+   "name": "🪁┆纸鸢┆动漫",
+   "type": 3,
+   "api": "csp_AppGhg",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "ATBG41W1m2mRDLr9fzdIKfRVpmAYL+mbD/mGUj3XeoPVt89Wl5ElboadA0GsT43i+IvMc21xkgbwmIQN8itgqYIOrYvlfEfdmqTRM8X/qtsI"
+  },
+  {
+   "key": "dadun",
+   "name": "😴┆打盹┆动漫",
+   "type": 3,
+   "api": "csp_DaDun",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "AVXGF7sYabpzwMej4jC8b/yC2IK3u+wPzCK998gFsVYw5GbJrXIs/Yr5yvfeX3nslGiWF3/+30M8vCzUQ2pTwR3+5gEk1Vz+Q+aBu0u7wQmj"
+  },
+  {
+   "key": "XingHui",
+   "name": "🌠┆星绘┆动漫",
+   "type": 3,
+   "api": "csp_XingHui",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "filterable": 1,
+   "ext": "AV/UygNtgwmTpZbIyKVEBdpJ4872Ccpxu/cZ2/maJ40kzFNmwRLYY1O27iGT9xQYtOU1sPTJCwvJ6l9TNbm/wPw="
+  },
+  {
+   "key": "FanShu",
+   "name": "🍠┆番薯┆动漫",
+   "type": 3,
+   "api": "csp_FanShu",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 1,
+   "ext": "AWUs6bnw075XYHqnbbjApy8rhqGTdmiS/hsIMZ1B6dChtJmWedPYJlvSY6CkIYj79UbiO0OTA1bSYf0tTJjX1cg="
+  },
+  {
+   "key": "XgAnime",
+   "name": "🍉┆西瓜┆动漫",
+   "type": 3,
+   "api": "csp_XgAnime",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "Manbo",
+   "name": "🕺┆曼波┆动漫",
+   "type": 3,
+   "api": "csp_AppGet",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "AUzH3yIWvgQkyhQw17uONTsfuN8PupZ/LJdr5C31Y/CWlzSNmarYI5kaJYN5c0p6+Oq0tXuTutQo9MHHytxulL5kmapDuAK5+2NTlpsUgBnr0tOamm69Fwb+jFDQ7VW46qf5EFY+Ea3PHzkpfeObKPM="
+  },
+  {
+   "key": "Gugu",
+   "name": "🐤┆咕咕┆动漫",
+   "type": 3,
+   "api": "csp_AppGet",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "ARKK6LQnl4dB2QciLugEzZ8QD2WdbeK23tPAre1QOEbbL5BfB8cV39JNfSd2+Xhcqr/z+V5To0krLYHUX7NtRtwYBC44/9ayncZMomdbv4ZCBNOUsBEedUQx7SWf1J0pE0BsLG9QlR8tURwRwx/sqT0="
+  },
+  {
+   "key": "Jianpian",
+   "name": "🧲┆荐片┆磁力",
+   "type": 3,
+   "api": "csp_Jianpian",
+   "searchable": 1,
+   "filterable": 1
+  },
+  {
+   "key": "Xb6v",
+   "name": "🔋┆6V┆磁力",
+   "type": 3,
+   "api": "csp_Xb6v",
+   "searchable": 1,
+   "filterable": 1
+  },
+  {
+   "key": "JSo",
+   "name": "🐾┆珈珈┆搜索",
+   "type": 3,
+   "api": "csp_JSo",
+   "searchable": 1,
+   "ext": {
+    "site": [
+     "https://j-so.com"
+    ]
+   }
+  },
+  {
+   "key": "Tiu6",
+   "name": "🍭┆Tiu6┆搜索",
+   "type": 3,
+   "api": "csp_Tiu6",
+   "searchable": 1,
+   "filterable": 1,
+   "ext": {
+    "site": [
+     "https://www.tiu6.cn"
+    ]
+   }
+  },
+  {
+   "key": "Buguyy",
+   "name": "🐦┆布谷┆音乐",
+   "type": 3,
+   "api": "csp_Buguyy",
+   "searchable": 1,
+   "filterable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "ChuXin",
+   "name": "💕┆初心┆音乐",
+   "type": 3,
+   "api": "csp_ChuXin",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "aiting",
+   "name": "🎧┆爱听┆音乐",
+   "type": 3,
+   "api": "csp_AiTingMusic",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "Music24bit",
+   "name": "🎼┆无损┆音乐",
+   "type": 3,
+   "api": "csp_Music24bit",
+   "searchable": 1,
+   "changeable": 1,
+   "ext": {
+    "categories": [
+     "周杰伦",
+     "林俊杰",
+     "陈奕迅",
+     "邓紫棋",
+     "薛之谦"
+    ]
+   }
+  },
+  {
+   "key": "TuXiaoBei",
+   "name": "🐰┆小兔┆少儿",
+   "type": 3,
+   "api": "csp_TuXiaoBei",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "BeiLeHu",
+   "name": "🐯┆小虎┆少儿",
+   "type": 3,
+   "api": "csp_BeiLeHu",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "少儿教育",
+   "name": "🧒┆少儿┆教育",
+   "type": 3,
+   "api": "csp_Bili",
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   },
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 0,
+   "ext": {
+    "json": "https://nos.netease.com/ysf/89370c8ddf36b5e1beb4d71adb921bda.txt"
+   }
+  },
+  {
+   "key": "小学课堂",
+   "name": "📚┆小学┆课堂",
+   "type": 3,
+   "api": "csp_Bili",
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   },
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 0,
+   "ext": {
+    "json": "https://nos.netease.com/ysf/d7a21cf34ede56f5c686ecfba5fc7e3f.txt"
+   }
+  },
+  {
+   "key": "初中课堂",
+   "name": "📐┆初中┆课堂",
+   "type": 3,
+   "api": "csp_Bili",
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   },
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 0,
+   "ext": {
+    "json": "https://nos.netease.com/ysf/8f55d520f8d70056695740ef151744a7.txt"
+   }
+  },
+  {
+   "key": "高中教育",
+   "name": "🎓┆高中┆课堂",
+   "type": 3,
+   "api": "csp_Bili",
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   },
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 0,
+   "ext": {
+    "json": "https://nos.netease.com/ysf/c66a4b5356141c49fd45ec51568017b4.txt"
+   }
+  },
+  {
+   "key": "BiliHeji",
+   "name": "🎉┆笔璃┆合集",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "ext": {
+    "json": "https://nos.netease.com/ysf/0075389dca9afadd4614e9713765ff17.txt"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.433
+   }
+  },
+  {
+   "name": "🎉┆笔璃┆歌曲",
+   "key": "BiliGequ",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 0,
+   "ext": {
+    "json": "https://nos.netease.com/ysf/6496356286589c68f52c2f99c0c674c7.txt"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.433
+   }
+  },
+  {
+   "key": "Kanqiu",
+   "name": "⚽┆看球┆体育",
+   "type": 3,
+   "api": "csp_Kanqiu",
+   "searchable": 0,
+   "filterable": 1,
+   "indexs": 0,
+   "ext": "http://www.88kanqiu.one",
+   "style": {
+    "type": "list"
+   }
+  },
+  {
+   "key": "Sir88",
+   "name": "🏟️┆超全┆体育",
+   "type": 3,
+   "api": "csp_Sir88",
+   "searchable": 0,
+   "filterable": 1,
+   "indexs": 0,
+   "style": {
+    "type": "list"
+   }
+  },
+  {
+   "key": "QiutongTY",
+   "name": "🏀┆球通┆体育",
+   "type": 3,
+   "api": "csp_QiutongTY",
+   "searchable": 0,
+   "filterable": 0,
+   "changeable": 1
+  },
+  {
+   "key": "GuaziTY",
+   "name": "🥜┆瓜子┆体育",
+   "type": 3,
+   "api": "csp_GuaziTY",
+   "searchable": 0,
+   "filterable": 0,
+   "changeable": 1
+  },
+  {
+   "key": "919TY",
+   "name": "🏅┆919┆体育",
+   "type": 3,
+   "api": "csp_C919TY",
+   "searchable": 0,
+   "filterable": 0,
+   "changeable": 1
+  },
+  {
+   "key": "TingBook",
+   "name": "📻┆六月┆有声",
+   "type": 3,
+   "api": "csp_TingBook",
+   "searchable": 1,
+   "indexs": 0,
+   "ext": "https://app.365ting.com",
+   "style": {
+    "type": "list"
+   }
+  },
+  {
+   "key": "TingBookJinXia",
+   "name": "🎙️┆堇夏┆有声",
+   "type": 3,
+   "api": "csp_TingBookJinXia",
+   "searchable": 1,
+   "filterable": 1,
+   "indexs": 0,
+   "ext": "https://m.ting15.com",
+   "style": {
+    "type": "list"
+   }
+  },
+  {
+   "key": "TingYou",
+   "name": "🎧┆听友┆有声",
+   "type": 3,
+   "api": "csp_TingYou",
+   "searchable": 1,
+   "indexs": 0,
+   "style": {
+    "type": "list"
+   }
+  },
+  {
+   "key": "Market",
+   "name": "🛒┆网盘┆市场",
+   "type": 3,
+   "api": "csp_Market",
+   "searchable": 0,
+   "indexs": 0,
+   "style": {
+    "type": "list"
+   },
+   "ext": {
+    "categories": [
+     {
+      "name": "潇洒资源一",
+      "url": "https://pan.quark.cn/s/969cc97687d3"
+     },
+     {
+      "name": "潇洒资源二",
+      "url": "https://drive.uc.cn/s/ba531661b3eb4"
+     },
+     {
+      "name": "奇奇更新一",
+      "url": "https://pan.quark.cn/s/ab00f85da8ea"
+     },
+     {
+      "name": "奇奇更新二",
+      "url": "https://drive.uc.cn/s/ef22fcbfdd934"
+     }
+    ]
+   }
+  },
+  {
+   "key": "push_agent",
+   "name": "💌┆推送┆接收",
+   "type": 3,
+   "api": "csp_Push",
+   "searchable": 0,
+   "changeable": 0,
+   "indexs": 0,
+   "timeout": 60
+  },
+  {
+   "key": "Fishdrive",
+   "name": "🐠┆摸鱼┆媒体库",
+   "type": 3,
+   "api": "csp_FishDrive",
+   "indexs": 0,
+   "searchable": 1,
+   "filterable": 1,
+   "ext": "https://tc-new.z.wiki/autoupload/iYHTWVx6T8RrCmqdGD6MOdiO_OyvX7mIgxFBfDMDErs/20260715/bf45/fishdrive.json"
+  },
+  {
+   "key": "Wallpaper",
+   "name": "🖼️┆摸鱼┆壁纸库",
+   "type": 3,
+   "api": "csp_Wallpaper",
+   "searchable": 0,
+   "indexs": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 0.56
+   }
+  },
+  {
+   "key": "drpy_js_豆瓣",
+   "name": "搜索 | 豆瓣[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/drpy.js",
+   "searchable": 1,
+   "quickSearch": 0,
+   "changeable": 0
+  },
+  {
+   "key": "drpy_js_磁力熊搜索",
+   "name": "搜索 | 磁力熊[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "indexs": 1,
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/cilixiong.js",
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 1
+  },
+  {
+   "key": "lf_js_search",
+   "name": "搜索 | 路飞[js]",
+   "type": 3,
+   "searchable": 0,
+   "changeable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/lf_search3_min.js"
+  },
+  {
+   "key": "drpy_js_荐片",
+   "name": "影视 | 荐片[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/荐片.js",
+   "timeout": 30
+  },
+  {
+   "key": "lf_js_p2p",
+   "name": "路飞 | 磁力[js]",
+   "type": 3,
+   "searchable": 1,
+   "changeable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/lf_p2p2_min.js",
+   "timeout": 30
+  },
+  {
+   "key": "lf_js_lf_live",
+   "name": "电视 | 直播[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/lf_live_min.js",
+   "style": {
+    "type": "oval"
+   },
+   "searchable": 1,
+   "changeable": 0,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/lf_live.txt"
+  },
+  {
+   "key": "荐片弹幕版",
+   "name": "弹幕 | 荐片[jar]",
+   "type": 3,
+   "api": "csp_Jianpian",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "./json/jianpian.json$$$1",
+   "timeout": 60
+  },
+  {
+   "key": "新6V",
+   "name": "弹幕 | 新6V[jar]",
+   "type": 3,
+   "api": "csp_Xb6v",
+   "searchable": 1,
+   "changeable": 1,
+   "timeout": 60,
+   "ext": "./lib/token.json$$$https://www.66ss.org$$$1"
+  },
+  {
+   "key": "drpy_js_酷云77",
+   "name": "影视 | 酷云77[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/酷云77.js"
+  },
+  {
+   "key": "drpy_js_快看",
+   "name": "影视 | 快看[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/快看.js"
+  },
+  {
+   "key": "drpy_js_爱看",
+   "name": "影视 | 爱看[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/爱看.js"
+  },
+  {
+   "key": "drpy_js_低端",
+   "name": "影视 | 低端[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/ddys_d.js"
+  },
+  {
+   "key": "drpy_js_南瓜影视",
+   "name": "影视 | 南瓜影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/南瓜影视.js"
+  },
+  {
+   "key": "drpy_js_Auete",
+   "name": "影视 | Auete[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/Auete.js"
+  },
+  {
+   "key": "drpy_js_cokemv",
+   "name": "影视 | cokemv[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/cokemv.js"
+  },
+  {
+   "key": "drpy_js_LIBVIO",
+   "name": "影视 | LIBVIO[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/LIBVIO.js"
+  },
+  {
+   "key": "drpy_js_voflix",
+   "name": "影视 | voflix[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/voflix.js"
+  },
+  {
+   "key": "drpy_js_两个BT",
+   "name": "影视 | 两个BT[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/两个BT.js"
+  },
+  {
+   "key": "drpy_js_量子影视",
+   "name": "影视 | 量子影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/量子影视.js"
+  },
+  {
+   "key": "drpy_js_农民",
+   "name": "影视 | 农民影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/农民影视.js"
+  },
+  {
+   "key": "drpy_js_在线之家",
+   "name": "影视 | 在线之家[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/在线之家.js"
+  },
+  {
+   "key": "drpy_js_量子资源",
+   "name": "影视 | 量子资源[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/量子资源.js"
+  },
+  {
+   "key": "drpy_js_369影视",
+   "name": "影视 | 369影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/369影视.js"
+  },
+  {
+   "key": "drpy_js_热播库",
+   "name": "影视 | 热播库[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/热播库.js"
+  },
+  {
+   "key": "drpy_js_蛋蛋剧",
+   "name": "影视 | 蛋蛋剧[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/蛋蛋剧.js"
+  },
+  {
+   "key": "drpy_js_B站影视",
+   "name": "影视 | B站影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/B站影视.js"
+  },
+  {
+   "key": "drpy_js_凌云影视",
+   "name": "影视 | 凌云影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/凌云影视.js"
+  },
+  {
+   "key": "drpy_js_孜然影视",
+   "name": "影视 | 孜然影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/孜然影视.js"
+  },
+  {
+   "key": "drpy_js_我爱跟剧",
+   "name": "影视 | 我爱跟剧[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/我爱跟剧.js"
+  },
+  {
+   "key": "drpy_js_干饭影视",
+   "name": "影视 | 干饭影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/干饭影视.js"
+  },
+  {
+   "key": "drpy_js_秋霞影视",
+   "name": "影视 | 秋霞影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/秋霞影视.js"
+  },
+  {
+   "key": "drpy_js_阿布影院",
+   "name": "影视 | 阿布影院[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/阿布影院.js"
+  },
+  {
+   "key": "drpy_js_电影先生",
+   "name": "影视 | 电影先生[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/电影先生.js"
+  },
+  {
+   "key": "drpy_js_落攻阁影视",
+   "name": "影视 | 落攻阁影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/落攻阁影视.js"
+  },
+  {
+   "key": "drpy_js_69美剧",
+   "name": "影视 | 69美剧[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/69美剧.js"
+  },
+  {
+   "key": "drpy_js_兄弟影视",
+   "name": "影视 | 兄弟影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/兄弟影视.js"
+  },
+  {
+   "key": "drpy_js_4k剧院",
+   "name": "影视 | 4k剧院[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/4k剧院.js"
+  },
+  {
+   "key": "drpy_js_爱迪影视",
+   "name": "影视 | 爱迪影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/爱迪影视.js"
+  },
+  {
+   "key": "drpy_js_539影视",
+   "name": "影视 | 539影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/539影视.js"
+  },
+  {
+   "key": "drpy_js_333影视",
+   "name": "影视 | 333影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/333影视.js"
+  },
+  {
+   "key": "drpy_js_996影视",
+   "name": "影视 | 996影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/996影视.js"
+  },
+  {
+   "key": "drpy_js_188影视",
+   "name": "影视 | 188影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/188影视.js"
+  },
+  {
+   "key": "drpy_js_哔嘀影视",
+   "name": "影视 | 哔嘀影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/哔嘀影视.js"
+  },
+  {
+   "key": "drpy_js_7喜影院",
+   "name": "影视 | 7喜影院[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/7喜影院.js"
+  },
+  {
+   "key": "drpy_js_18哈",
+   "name": "影视 | 18哈[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/18哈.js"
+  },
+  {
+   "key": "drpy_js_567电影院",
+   "name": "影视 | 567电影院[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/567电影院.js"
+  },
+  {
+   "key": "drpy_js_Fun4K",
+   "name": "影视 | Fun4K[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/Fun4K.js"
+  },
+  {
+   "key": "drpy_js_KOK影院",
+   "name": "影视 | KOK影院[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/KOK影院.js"
+  },
+  {
+   "key": "drpy_js_TVB云播",
+   "name": "影视 | TVB云播[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/TVB云播.js"
+  },
+  {
+   "key": "drpy_js_UrleBird[飞]",
+   "name": "影视 | UrleBird[飞][js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/UrleBird[飞].js"
+  },
+  {
+   "key": "drpy_js_爱看影院",
+   "name": "影视 | 爱看影院[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/爱看影院.js"
+  },
+  {
+   "key": "drpy_js_北川影视",
+   "name": "影视 | 北川影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/北川影视.js"
+  },
+  {
+   "key": "drpy_js_尘落影视",
+   "name": "影视 | 尘落影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/尘落影视.js"
+  },
+  {
+   "key": "drpy_js_达达龟",
+   "name": "影视 | 达达龟[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/达达龟.js"
+  },
+  {
+   "key": "drpy_js_蛋蛋赞",
+   "name": "影视 | 蛋蛋赞[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/蛋蛋赞.js"
+  },
+  {
+   "key": "drpy_js_多瑙影视",
+   "name": "影视 | 多瑙影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/多瑙影视.js"
+  },
+  {
+   "key": "drpy_js_剧迷su",
+   "name": "影视 | 剧迷su[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/剧迷su.js"
+  },
+  {
+   "key": "drpy_js_看韩剧",
+   "name": "影视 | 看韩剧[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/看韩剧.js"
+  },
+  {
+   "key": "drpy_js_看了么",
+   "name": "影视 | 看了么[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/看了么.js"
+  },
+  {
+   "key": "drpy_js_蓝光影院",
+   "name": "影视 | 蓝光影院[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/蓝光影院.js"
+  },
+  {
+   "key": "drpy_js_首播影院",
+   "name": "影视 | 首播影院[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/首播影院.js"
+  },
+  {
+   "key": "drpy_js_小白菜电影",
+   "name": "影视 | 小白菜电影[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/小白菜电影.js"
+  },
+  {
+   "key": "drpy_js_影视工场",
+   "name": "影视 | 影视工场[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/影视工场.js"
+  },
+  {
+   "key": "drpy_js_影视之家[V2]",
+   "name": "影视 | 影视之家[V2][js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/影视之家[V2].js"
+  },
+  {
+   "key": "drpy_js_悠久影院",
+   "name": "影视 | 悠久影院[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/悠久影院.js"
+  },
+  {
+   "key": "drpy_js_中国人线上看",
+   "name": "影视 | 中国人线上看[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/中国人线上看.js"
+  },
+  {
+   "key": "drpy_js_555电影[V2]",
+   "name": "影视 | 555电影[V2]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/555电影[V2].js"
+  },
+  {
+   "key": "drpy_js_69美剧[V2]",
+   "name": "影视 | 69美剧[V2]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/69美剧[V2].js"
+  },
+  {
+   "key": "drpy_js_cokemv[V2]",
+   "name": "影视 | cokemv[V2]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/cokemv[V2].js"
+  },
+  {
+   "key": "drpy_js_UM电影[V2]",
+   "name": "影视 | UM电影[V2]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/UM电影[V2].js"
+  },
+  {
+   "key": "drpy_js_爱迪[V2]",
+   "name": "影视 | 爱迪[V2][js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/爱迪[V2].js"
+  },
+  {
+   "key": "drpy_js_宝片[V2]",
+   "name": "影视 | 宝片[V2]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/宝片[V2].js"
+  },
+  {
+   "key": "drpy_js_刺桐[V2]",
+   "name": "影视 | 刺桐[V2][js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/刺桐[V2].js"
+  },
+  {
+   "key": "drpy_js_咕噜[V2]",
+   "name": "影视 | 咕噜[V2]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/咕噜[V2].js"
+  },
+  {
+   "key": "drpy_js_吼吼[V2]",
+   "name": "影视 | 吼吼[V2]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/吼吼[V2].js"
+  },
+  {
+   "key": "drpy_js_曲奇影视[V2]",
+   "name": "影视 | 曲奇影视[V2]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/曲奇影视[V2].js"
+  },
+  {
+   "key": "drpy_js_影探[V2]",
+   "name": "影视 | 影探[V2]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/影探[V2].js"
+  },
+  {
+   "key": "drpy_js_北极狐[V2]",
+   "name": "影视 | 北极狐[V2]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/北极狐[V2].js"
+  },
+  {
+   "key": "drpy_js_大米星球[V2]",
+   "name": "影视 | 大米星球[V2]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/大米星球[V2].js"
+  },
+  {
+   "key": "drpy_js_奈飞狗[V2]",
+   "name": "影视 | 奈飞狗[V2]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/奈飞狗[V2].js"
+  },
+  {
+   "key": "drpy_js_思古影视[V2]",
+   "name": "影视 | 思古影视[V2]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/思古影视[V2].js"
+  },
+  {
+   "key": "drpy_js_映迷[V2]",
+   "name": "影视 | 映迷[V2]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/映迷[V2].js"
+  },
+  {
+   "key": "drpy_js_美益达[V2]",
+   "name": "影视 | 美益达[V2]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/美益达[V2].js"
+  },
+  {
+   "key": "drpy_js_落攻阁影视[V2]",
+   "name": "影视 | 落攻阁影视[V2]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/落攻阁影视[V2].js"
+  },
+  {
+   "key": "drpy_js_西门[V2]",
+   "name": "影视 | 西门[V2]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/西门[V2].js"
+  },
+  {
+   "key": "drpy_js_路人甲[V2]",
+   "name": "影视 | 路人甲[V2]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/路人甲[V2].js"
+  },
+  {
+   "key": "drpy_js_鑫鑫[V2]",
+   "name": "影视 | 鑫鑫[V2]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/鑫鑫[V2].js"
+  },
+  {
+   "key": "drpy_js_360影视",
+   "name": "官源 | 360[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/360影视.js"
+  },
+  {
+   "key": "drpy_js_百忙无果",
+   "name": "官源 | 芒果[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/百忙无果.js"
+  },
+  {
+   "key": "drpy_js_腾云驾雾",
+   "name": "官源 | 腾讯[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/腾云驾雾.js"
+  },
+  {
+   "key": "drpy_js_奇珍异兽",
+   "name": "官源 | 爱奇艺[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/奇珍异兽.js"
+  },
+  {
+   "key": "drpy_js_菜狗",
+   "name": "官源 | 搜狗[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/菜狗.js"
+  },
+  {
+   "key": "drpy_js_优酷",
+   "name": "官源 | 优酷[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/优酷.js"
+  },
+  {
+   "key": "drpy_js_4KHDR",
+   "name": "磁力 | 4KHDR[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/4khdr.js",
+   "playerType": "1",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 30
+  },
+  {
+   "key": "drpy_js_极影网",
+   "name": "磁力 | 极影网[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/jiyingw.js",
+   "playerType": "1",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 30
+  },
+  {
+   "key": "drpy_js_MP4US",
+   "name": "磁力 | MP4电影[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/mp4us.js",
+   "playerType": "1",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 30
+  },
+  {
+   "key": "drpy_js_电影港",
+   "name": "磁力 | 电影港[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/dygang.js",
+   "playerType": "1",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 30
+  },
+  {
+   "key": "drpy_js_kuba",
+   "name": "磁力 | 酷吧[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/kuba.js",
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 30
+  },
+  {
+   "key": "drpy_js_xb6v",
+   "name": "磁力 | 新版6v[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/xb6v.js",
+   "playerType": "1",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 30
+  },
+  {
+   "key": "drpy_js_美剧迷",
+   "name": "磁力 | 美剧迷[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/meijumi.js",
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 30
+  },
+  {
+   "key": "drpy_js_ddys",
+   "name": "影视 | 低端影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/ddys.js",
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 30
+  },
+  {
+   "key": "drpy_js_tzfile",
+   "name": "影视 | 团长影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/tzfile.js",
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 30
+  },
+  {
+   "key": "drpy_js_dydhhy",
+   "name": "影视 | dydhhy[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/dydhhy.js",
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 30
+  },
+  {
+   "key": "drpy_js_97tvs",
+   "name": "影视 | 97tvs[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/97tvs.js",
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 30
+  },
+  {
+   "key": "drpy_js_rrdyw",
+   "name": "影视 | rrdyw[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/rrdyw.js",
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 30
+  },
+  {
+   "key": "drpy_js_校长影视",
+   "name": "夸克 | 校长影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/xzys.js",
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 30
+  },
+  {
+   "key": "drpy_js_yyets",
+   "name": "夸克 | 人人影视搜[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/yyets.js",
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 30
+  },
+  {
+   "key": "drpy_js_奇妙搜[夸]",
+   "name": "夸克 | 奇妙搜[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/qimiao.js",
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 30
+  },
+  {
+   "key": "drpy_js_愛盤搜",
+   "name": "夸克 | 爱盘搜[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/aipanso.js",
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 30
+  },
+  {
+   "key": "drpy_js_趣盤搜",
+   "name": "夸克 | 趣盘搜[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/funletu.js",
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 30
+  },
+  {
+   "key": "drpy_js_meow",
+   "name": "影视 | meow搜[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/meow.js",
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 30
+  },
+  {
+   "key": "drpy_js_磁力熊[磁]",
+   "name": "磁力 | 磁力熊[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "ext": "./js/磁力熊[磁].js",
+   "timeout": 30
+  },
+  {
+   "key": "drpy_js_6V新版[磁]",
+   "name": "磁力 | 6V新版[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "ext": "./js/6V新版[磁].js",
+   "timeout": 30
+  },
+  {
+   "key": "drpy_js_童趣",
+   "name": "少儿 | 童趣[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   },
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/童趣.js"
+  },
+  {
+   "key": "drpy_js_兔小贝",
+   "name": "少儿 | 兔小贝[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   },
+   "changeable": 0,
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/兔小贝.js"
+  },
+  {
+   "key": "drpy_js_有声绘本网",
+   "name": "少儿 | 有声绘本[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1
+   },
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/有声绘本网.js"
+  },
+  {
+   "key": "drpy_js_我的哔哩",
+   "name": "弹幕 | 哔哩合集[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   },
+   "changeable": 0,
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/我的哔哩.js"
+  },
+  {
+   "key": "drpy_js_哔哩直播",
+   "name": "弹幕 | 哔哩直播[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   },
+   "changeable": 0,
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/哔哩直播.js"
+  },
+  {
+   "key": "drpy_js_哔哩影视",
+   "name": "弹幕 | 哔哩影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   },
+   "changeable": 0,
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/哔哩影视.js"
+  },
+  {
+   "key": "drpy_js_JustLive",
+   "name": "弹幕 | JustLive[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   },
+   "changeable": 0,
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/JustLive.js"
+  },
+  {
+   "key": "drpy_js_斗鱼直播",
+   "name": "直播 | 斗鱼[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   },
+   "changeable": 0,
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/斗鱼直播.js"
+  },
+  {
+   "key": "drpy_js_虎牙直播",
+   "name": "直播 | 虎牙[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   },
+   "changeable": 0,
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/虎牙直播.js"
+  },
+  {
+   "key": "drpy_js_310直播",
+   "name": "体育 | 310直播[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1
+   },
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/310直播.js"
+  },
+  {
+   "key": "drpy_js_88看球",
+   "name": "体育 | 88看球[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1
+   },
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/88看球.js"
+  },
+  {
+   "key": "drpy_js_JRKAN直播",
+   "name": "体育 | JRKAN直播[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy.min.js",
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1
+   },
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/JRKAN直播.js"
+  },
+  {
+   "key": "drpy_js_抓饭体育",
+   "name": "体育 | 抓饭体育[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy.min.js",
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1
+   },
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/抓饭体育.js"
+  },
+  {
+   "key": "drpy_js_好趣网",
+   "name": "电视 | 好趣网[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "style": {
+    "type": "rect",
+    "ratio": 1.333
+   },
+   "changeable": 0,
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/好趣网.js"
+  },
+  {
+   "key": "drpy_js_相声随身听",
+   "name": "相声 | 相声随身听[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "changeable": 0,
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/相声随身听.js"
+  },
+  {
+   "key": "drpy_js_评书随身听",
+   "name": "评书 | 评书随身听[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "changeable": 0,
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/评书随身听.js"
+  },
+  {
+   "key": "drpy_js_武享吧",
+   "name": "格斗 | 武享吧[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "changeable": 0,
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/武享吧.js"
+  },
+  {
+   "key": "drpy_js_Alist",
+   "name": "网盘 | Alist[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/alist.min.js",
+   "changeable": 0,
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/alist.json"
+  },
+  {
+   "key": "drpy_js_58动漫",
+   "name": "动漫 | 58动漫[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/58动漫.js"
+  },
+  {
+   "key": "drpy_js_AGE动漫",
+   "name": "动漫 | AGE动漫[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/AGE动漫.js"
+  },
+  {
+   "key": "drpy_js_AnFuns",
+   "name": "动漫 | AnFuns[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/AnFuns.js"
+  },
+  {
+   "key": "drpy_js_Anime1动畫",
+   "name": "动漫 | Anime1动畫[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/Anime1动畫.js"
+  },
+  {
+   "key": "drpy_js_NT动漫",
+   "name": "动漫 | NT动漫[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/NT动漫.js"
+  },
+  {
+   "key": "drpy_js_NyaFun",
+   "name": "动漫 | NyaFun[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/NyaFun.js"
+  },
+  {
+   "key": "drpy_js_爱弹幕",
+   "name": "动漫 | 爱弹幕[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/爱弹幕.js"
+  },
+  {
+   "key": "drpy_js_动漫岛",
+   "name": "动漫 | 动漫岛[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/动漫岛.js"
+  },
+  {
+   "key": "drpy_js_路漫漫",
+   "name": "动漫 | 路漫漫[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/路漫漫.js"
+  },
+  {
+   "key": "drpy_js_喵次元",
+   "name": "影视 | 喵次元[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/喵次元.js"
+  },
+  {
+   "key": "drpy_js_奇米动漫",
+   "name": "动漫 | 奇米动漫[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/奇米动漫.js"
+  },
+  {
+   "key": "drpy_js_去看吧",
+   "name": "动漫 | 去看吧[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/去看吧.js"
+  },
+  {
+   "key": "drpy_js_曲奇动漫",
+   "name": "动漫 | 曲奇动漫[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/曲奇动漫.js"
+  },
+  {
+   "key": "drpy_js_异世界动漫漫",
+   "name": "动漫 | 异世界动漫[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/异世界动漫.js"
+  },
+  {
+   "key": "drpy_js_怡萱动漫",
+   "name": "动漫 | 怡萱动漫[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/怡萱动漫.js"
+  },
+  {
+   "key": "drpy_js_A8音乐",
+   "name": "音频 | A8音乐[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/A8音乐.js"
+  },
+  {
+   "key": "drpy_js_DJ音乐",
+   "name": "音频 | DJ音乐[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1
+   },
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/DJ音乐.js"
+  },
+  {
+   "key": "drpy_js_啦啦DJ",
+   "name": "音频 | 啦啦DJ[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1
+   },
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/啦啦DJ.js"
+  },
+  {
+   "key": "drpy_js_清风DJ",
+   "name": "音频 | 清风DJ[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1
+   },
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/清风DJ.js"
+  },
+  {
+   "key": "drpy_js_广播迷FM",
+   "name": "广播 | 广播迷FM[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "changeable": 0,
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/广播迷FM.js"
+  },
+  {
+   "key": "drpy_js_蜻蜓FM",
+   "name": "广播 | 蜻蜓FM[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "changeable": 0,
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/蜻蜓FM.js"
+  },
+  {
+   "key": "drpy_js_i275听书",
+   "name": "听书 | i275听书[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1
+   },
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/i275听书.js"
+  },
+  {
+   "key": "drpy_js_爱上你听书网",
+   "name": "听书 | 爱上你听书[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1
+   },
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/爱上你听书网.js"
+  },
+  {
+   "key": "drpy_js_博看听书",
+   "name": "听书 | 博看听书[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1
+   },
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/博看听书.js"
+  },
+  {
+   "key": "drpy_js_海洋听书",
+   "name": "听书 | 海洋听书[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1
+   },
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/海洋听书.js"
+  },
+  {
+   "key": "drpy_js_六月听书",
+   "name": "听书 | 六月听书[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1
+   },
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/六月听书.js"
+  },
+  {
+   "key": "drpy_js_有声小说",
+   "name": "听书 | 有声小说[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1
+   },
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/有声小说吧.js"
+  },
+  {
+   "key": "drpy_js_播客",
+   "name": "聚合 | 播客[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/播客.js"
+  },
+  {
+   "key": "drpy_js_短视频",
+   "name": "聚合 | 短视频[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "changeable": 0,
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/短视频.js"
+  },
+  {
+   "key": "drpy_js_酷6网",
+   "name": "聚合 | 酷6网[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "changeable": 0,
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/酷6网.js"
+  },
+  {
+   "key": "drpy_js_网易公版影像",
+   "name": "聚合 | 网易公版[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   },
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/网易公版影像.js"
+  },
+  {
+   "key": "drpy_js_爱车MV",
+   "name": "MV | 爱车MV[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1
+   },
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/爱车MV.js"
+  },
+  {
+   "key": "drpy_js_酷奇MV",
+   "name": "MV | 酷奇[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1
+   },
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/酷奇MV.js"
+  },
+  {
+   "key": "drpy_js_爱看机器人",
+   "name": "影视 | 爱看机器人[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/爱看机器人.js"
+  },
+  {
+   "key": "drpy_js_ikanbot2",
+   "name": "影视 | 爱看机器人2[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/ikanbot2.js"
+  },
+  {
+   "key": "drpy_js_ikanbot3",
+   "name": "影视 | 爱看机器人3[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/ikanbot3.js"
+  },
+  {
+   "key": "drpy_js_jsapi2",
+   "name": "影视 | 百度测试[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/jsapi2.js"
+  },
+  {
+   "key": "drpy_js_139影视",
+   "name": "影视 | 139影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/139影视.js"
+  },
+  {
+   "key": "drpy_js_348电影网",
+   "name": "影视 | 348电影网[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/348电影网.js"
+  },
+  {
+   "key": "drpy_js_4K电影网",
+   "name": "影视 | 4K电影网[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/4K电影网.js"
+  },
+  {
+   "key": "drpy_js_8号影院",
+   "name": "影视 | 8号影院[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/8号影院.js"
+  },
+  {
+   "key": "drpy_js_JangoIndex",
+   "name": "影视 | JangoIndex[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/JangoIndex.js"
+  },
+  {
+   "key": "drpy_js_NY影院",
+   "name": "影视 | NY影院[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/NY影院.js"
+  },
+  {
+   "key": "drpy_js_被窝电影",
+   "name": "影视 | 被窝电影[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/被窝电影.js"
+  },
+  {
+   "key": "drpy_js_厂长资源",
+   "name": "影视 | 厂长资源[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/厂长资源.js"
+  },
+  {
+   "key": "drpy_js_楚门影院",
+   "name": "影视 | 楚门影院[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/楚门影院.js"
+  },
+  {
+   "key": "drpy_js_大米星球",
+   "name": "影视 | 大米星球[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/大米星球.js"
+  },
+  {
+   "key": "drpy_js_飞兔影视",
+   "name": "影视 | 飞兔影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/飞兔影视.js"
+  },
+  {
+   "key": "drpy_js_海兔影院",
+   "name": "影视 | 海兔影院[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/海兔影院.js"
+  },
+  {
+   "key": "drpy_js_花猫TV",
+   "name": "影视 | 花猫TV[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/花猫TV.js"
+  },
+  {
+   "key": "drpy_js_花屋影院",
+   "name": "影视 | 花屋影院[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/花屋影院.js"
+  },
+  {
+   "key": "drpy_js_开眼视频",
+   "name": "影视 | 开眼视频[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/开眼视频.js"
+  },
+  {
+   "key": "drpy_js_徕米TV",
+   "name": "影视 | 徕米TV[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/徕米TV.js"
+  },
+  {
+   "key": "drpy_js_乐鱼影视",
+   "name": "影视 | 乐鱼影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/乐鱼影视.js"
+  },
+  {
+   "key": "drpy_js_美剧网",
+   "name": "影视 | 美剧网[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/美剧网.js"
+  },
+  {
+   "key": "drpy_js_美视网",
+   "name": "影视 | 美视网[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/美视网.js"
+  },
+  {
+   "key": "drpy_js_米爱影视",
+   "name": "影视 | 米爱影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/米爱影视.js"
+  },
+  {
+   "key": "drpy_js_免费看",
+   "name": "影视 | 免费看[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/免费看.js"
+  },
+  {
+   "key": "drpy_js_奈飞中文",
+   "name": "影视 | 奈飞中文[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/奈飞中文.js"
+  },
+  {
+   "key": "drpy_js_欧帝影院",
+   "name": "影视 | 欧帝影院[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/欧帝影院.js"
+  },
+  {
+   "key": "drpy_js_皮皮鸭",
+   "name": "影视 | 皮皮鸭[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/皮皮鸭.js"
+  },
+  {
+   "key": "drpy_js_朴樱影视",
+   "name": "影视 | 朴樱影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/朴樱影视.js"
+  },
+  {
+   "key": "drpy_js_秋霞影院",
+   "name": "影视 | 秋霞影院[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/秋霞.js"
+  },
+  {
+   "key": "drpy_js_热播之家",
+   "name": "影视 | 热播之家[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/热播之家.js"
+  },
+  {
+   "key": "drpy_js_人人影视",
+   "name": "影视 | 人人影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/人人影视.js"
+  },
+  {
+   "key": "drpy_js_骚火电影",
+   "name": "影视 | 骚火电影[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/骚火电影.js"
+  },
+  {
+   "key": "drpy_js_时光影视",
+   "name": "影视 | 时光影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/时光影视.js"
+  },
+  {
+   "key": "drpy_js_思古影视",
+   "name": "影视 | 思古影视",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/思古影视.js"
+  },
+  {
+   "key": "drpy_js_私人影院",
+   "name": "影视 | 私人影院[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/私人影院.js"
+  },
+  {
+   "key": "drpy_js_素白白",
+   "name": "影视 | 素白白[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/素白白.js"
+  },
+  {
+   "key": "drpy_js_网飞.TV",
+   "name": "影视 | 网飞.TV[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/网飞.TV.js"
+  },
+  {
+   "key": "drpy_js_西瓜影院",
+   "name": "影视 | 西瓜影院[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/西瓜影院.js"
+  },
+  {
+   "key": "drpy_js_蜥蜴影视",
+   "name": "影视 | 蜥蜴影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/蜥蜴影视.js"
+  },
+  {
+   "key": "drpy_js_小狗影院",
+   "name": "影视 | 小狗影院[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/小狗影院.js"
+  },
+  {
+   "key": "drpy_js_新视觉影视",
+   "name": "影视 | 新视觉影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/新视觉影视.js"
+  },
+  {
+   "key": "drpy_js_星辰影院",
+   "name": "影视 | 星辰影院[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/星辰.js"
+  },
+  {
+   "key": "drpy_js_玄天",
+   "name": "影视 | 玄天[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/玄天.js"
+  },
+  {
+   "key": "drpy_js_映迷影院",
+   "name": "影视 | 映迷影院[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/映迷影院.js"
+  },
+  {
+   "key": "drpy_js_中国人",
+   "name": "影视 | 中国人[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/中国人.js"
+  },
+  {
+   "key": "drpy_js_追剧迷",
+   "name": "影视 | 追剧迷[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/追剧迷.js"
+  },
+  {
+   "key": "drpy_js_子子影视",
+   "name": "影视 | 子子影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/子子影视.js"
+  },
+  {
+   "key": "drpy_js_大师兄影视",
+   "name": "起飞 | 大师兄影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/大师兄影视.js"
+  },
+  {
+   "key": "drpy_js_华乐影院",
+   "name": "起飞 | 华乐影院[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/华乐影院[飞].js"
+  },
+  {
+   "key": "drpy_js_天天视频",
+   "name": "起飞 | 天天视频[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/天天视频[飞].js"
+  },
+  {
+   "key": "drpy_js_起飞影院",
+   "name": "起飞 | 起飞影院[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/起飞影院.js"
+  },
+  {
+   "key": "drpy_js_兰花影院",
+   "name": "起飞 | 兰花影院[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/兰花影院.js"
+  },
+  {
+   "key": "drpy_js_胖虎",
+   "name": "起飞 | 胖虎[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/胖虎.js"
+  },
+  {
+   "key": "drpy_js_555影视[飞]",
+   "name": "起飞 | 555影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/555影视[飞].js"
+  },
+  {
+   "key": "drpy_js_if101[飞]",
+   "name": "起飞 | if101[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/if101[飞].js"
+  },
+  {
+   "key": "drpy_js_KUBO影视[飞]",
+   "name": "起飞 | KUBO影视[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/KUBO影视[飞].js"
+  },
+  {
+   "key": "drpy_js_爱壹帆[飞]",
+   "name": "起飞 | 爱壹帆[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/爱壹帆[飞].js"
+  },
+  {
+   "key": "drpy_js_独播库[飞]",
+   "name": "起飞 | 独播库[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/独播库[飞].js"
+  },
+  {
+   "key": "drpy_js_欧乐影院[飞]",
+   "name": "起飞 | 欧乐影院[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/欧乐影院[飞].js"
+  },
+  {
+   "key": "drpy_js_小宝影院[飞]",
+   "name": "起飞 | 小宝影院[js]",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "./js/小宝影院[飞].js"
+  },
+  {
+   "key": "應用商店",
+   "name": "應用商店",
+   "type": 3,
+   "api": "csp_Market",
+   "searchable": 0,
+   "changeable": 0,
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/json/market.json"
+  },
+  {
+   "key": "bb",
+   "name": "配置接口完全免费",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/drpy.js"
+  },
+  {
+   "key": "cc",
+   "name": "请勿相信视频中任何广告",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/drpy.js"
+  },
+  {
+   "key": "csp_YGP",
+   "name": "预告片┃新片",
+   "type": 3,
+   "api": "csp_YGP",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0
+  },
+  {
+   "key": "csp_Bili",
+   "name": "哔哩┃合集",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 1,
+   "quickSearch": 1,
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   },
+   "filterable": 1,
+   "changeable": 0,
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/json/chuqiuyu.json"
+  },
+  {
+   "key": "csp_xuexi",
+   "name": "哔哩┃课堂",
+   "type": "3",
+   "api": "csp_Bili",
+   "searchable": "0",
+   "quickSearch": "0",
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   },
+   "filterable": "1",
+   "changeable": 0,
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/json/xuexi.json"
+  },
+  {
+   "key": "88js",
+   "name": " 88┃看球",
+   "type": 3,
+   "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
+   "ext": "https://notabug.org/fantaiying/ext/raw/main/88看球.js",
+   "style": {
+    "type": "list"
+   },
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 0
+  },
+  {
+   "key": "310js",
+   "name": " 310┃看球",
+   "type": 3,
+   "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
+   "ext": "https://notabug.org/fantaiying/ext/raw/main/310直播.js",
+   "style": {
+    "type": "list"
+   },
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 0
+  },
+  {
+   "key": "Jrsjs",
+   "name": " Jrs┃球迷",
+   "type": 3,
+   "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
+   "ext": "https://notabug.org/fantaiying/ext/raw/main/jrk.js",
+   "style": {
+    "type": "list"
+   },
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 0
+  },
+  {
+   "key": "酷奇",
+   "name": "酷奇┃MV",
+   "type": 3,
+   "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
+   "ext": "https://notabug.org/fantaiying/ext/raw/main/酷奇MV.js",
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   },
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 0
+  },
+  {
+   "key": "MTV",
+   "name": "明星┃MV",
+   "type": 3,
+   "api": "csp_Bili",
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   },
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 0,
+   "ext": {
+    "json": "https://notabug.org/fantaiying/ext/raw/main/MTV.json"
+   }
+  },
+  {
+   "key": "虎牙直播js",
+   "name": "虎牙┃直播",
+   "type": 3,
+   "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.js",
+   "ext": "https://notabug.org/fantaiying/ext/raw/main/huya2.js",
+   "style": {
+    "type": "rect",
+    "ratio": 1.755
+   },
+   "playerType": "2",
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 0
+  },
+  {
+   "key": "斗鱼js",
+   "name": "斗鱼┃直播",
+   "type": 3,
+   "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
+   "ext": "https://notabug.org/fantaiying/ext/raw/main/斗鱼直播.js",
+   "style": {
+    "type": "rect",
+    "ratio": 1.755
+   },
+   "playerType": "2",
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 0
+  },
+  {
+   "key": "有声小说js",
+   "name": "有声┃小说",
+   "type": 3,
+   "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
+   "ext": "https://notabug.org/fantaiying/ext/raw/main/有声小说吧.js",
+   "style": {
+    "type": "rect",
+    "ratio": 1
+   },
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 0
+  },
+  {
+   "key": "Lib",
+   "name": "立播┃秒播",
+   "type": 3,
+   "api": "csp_Libvio",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "ext": {
+    "Cloud-drive": "tvfan/Cloud-drive.txt",
+    "from": "4k|auto"
+   }
+  },
+  {
+   "key": "贱贱",
+   "name": "贱贱┃P2P",
+   "type": 3,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "playerType": "1",
+   "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
+   "ext": "https://notabug.org/fantaiying/ext/raw/main/jp.js"
+  },
+  {
+   "key": "百度",
+   "name": "百度┃采集",
+   "type": 1,
+   "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
+   "searchable": 1,
+   "filterable": 0,
+   "categories": [
+    "国产动漫",
+    "日韩动漫",
+    "大陆剧",
+    "欧美剧",
+    "韩剧",
+    "日剧",
+    "动作片",
+    "喜剧片",
+    "爱情片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片"
+   ]
+  },
+  {
+   "key": "量子",
+   "name": "量子┃采集",
+   "type": 0,
+   "api": "https://cj.lziapi.com/api.php/provide/vod/at/xml/",
+   "searchable": 1,
+   "changeable": 1,
+   "categories": [
+    "国产动漫",
+    "日韩动漫",
+    "国产剧",
+    "韩国剧",
+    "日本剧",
+    "电影片",
+    "连续剧",
+    "综艺片",
+    "动漫片",
+    "动作片",
+    "喜剧片",
+    "爱情片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片",
+    "台湾剧",
+    "香港剧",
+    "欧美剧",
+    "记录片",
+    "海外剧",
+    "泰国剧",
+    "大陆综艺",
+    "港台综艺",
+    "日韩综艺",
+    "欧美综艺",
+    "欧美动漫",
+    "港台动漫",
+    "海外动漫",
+    "体育",
+    "足球",
+    "篮球",
+    "网球",
+    "斯诺克"
+   ]
+  },
+  {
+   "key": "非凡",
+   "name": "非凡┃采集",
+   "type": 0,
+   "api": "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/",
+   "searchable": 1,
+   "changeable": 1,
+   "categories": [
+    "国产动漫",
+    "日韩动漫",
+    "国产剧",
+    "韩国剧",
+    "日本剧",
+    "电影片",
+    "连续剧",
+    "综艺片",
+    "动漫片",
+    "动作片",
+    "喜剧片",
+    "爱情片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片",
+    "香港剧",
+    "欧美剧",
+    "记录片",
+    "台湾剧",
+    "海外剧",
+    "泰国剧",
+    "大陆综艺",
+    "港台综艺",
+    "日韩综艺",
+    "欧美综艺",
+    "欧美动漫",
+    "港台动漫",
+    "海外动漫"
+   ]
+  },
+  {
+   "key": "haiwaikan",
+   "name": "海外看┃采集",
+   "type": 1,
+   "api": "https://haiwaikan.com/api.php/provide/vod",
+   "searchable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "暴風",
+   "name": "暴風┃采集",
+   "type": 1,
+   "api": "https://bfzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "索尼",
+   "name": "索尼┃采集",
+   "type": 1,
+   "api": "https://suoniapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "changeable": 1
+  },
+  {
+   "key": "快帆",
+   "name": "快帆┃采集",
+   "type": 1,
+   "api": "https://api.kuaifan.tv/api.php/provide/vod",
+   "searchable": 1,
+   "changeable": 1
+  }
+ ],
+ "lives": [
+  {
+   "name": "superiptv",
+   "type": 0,
+   "url": "http://127.0.0.1:5266/iptv.m3u",
+   "playerType": 2
+  }
+ ],
+ "parses": [],
+ "flags": [],
+ "ijk": [
+  {
+   "group": "软解码",
+   "options": [
+    {
+     "category": 4,
+     "name": "opensles",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "overlay-format",
+     "value": "842225234"
+    },
+    {
+     "category": 4,
+     "name": "framedrop",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "soundtouch",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "start-on-prepared",
+     "value": "1"
+    },
+    {
+     "category": 1,
+     "name": "http-detect-range-support",
+     "value": "0"
+    },
+    {
+     "category": 1,
+     "name": "fflags",
+     "value": "fastseek"
+    },
+    {
+     "category": 2,
+     "name": "skip_loop_filter",
+     "value": "48"
+    },
+    {
+     "category": 4,
+     "name": "reconnect",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "enable-accurate-seek",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-auto-rotate",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-handle-resolution-change",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-hevc",
+     "value": "0"
+    },
+    {
+     "category": 1,
+     "name": "dns_cache_timeout",
+     "value": "600000000"
+    }
+   ]
+  },
+  {
+   "group": "硬解码",
+   "options": [
+    {
+     "category": 4,
+     "name": "opensles",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "overlay-format",
+     "value": "842225234"
+    },
+    {
+     "category": 4,
+     "name": "framedrop",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "soundtouch",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "start-on-prepared",
+     "value": "1"
+    },
+    {
+     "category": 1,
+     "name": "http-detect-range-support",
+     "value": "0"
+    },
+    {
+     "category": 1,
+     "name": "fflags",
+     "value": "fastseek"
+    },
+    {
+     "category": 2,
+     "name": "skip_loop_filter",
+     "value": "48"
+    },
+    {
+     "category": 4,
+     "name": "reconnect",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "enable-accurate-seek",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-auto-rotate",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-handle-resolution-change",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-hevc",
+     "value": "1"
+    },
+    {
+     "category": 1,
+     "name": "dns_cache_timeout",
+     "value": "600000000"
+    }
+   ]
+  }
+ ]
+}
