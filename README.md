@@ -4,6 +4,10 @@
 
 当前产物：**349 个站点**（摸鱼原生 101 + 聚合补充 248）。
 
+> **已部署仓库**：https://github.com/xueyang1985/my
+> · 自动更新：每周一 11:00（北京时间） · Actions 已跑通 2 次 · GitHub Pages 已开启
+> · 壳子直接填：`https://xueyang1985.github.io/my/dist/interface.json`
+
 ---
 
 ## 一、先说结论（2026-12-21 实测）
@@ -110,28 +114,30 @@ https://cdn.jsdelivr.net/gh/<你的用户名>/moyuer-api@main/dist/spider.jar;md
 
 ---
 
-## 五、壳子里填哪个地址
+## 五、壳子里填哪个地址（三种通道，分工不同）
 
-首选 jsDelivr：
+实测发现一个必须注意的事：**jsDelivr 对 `.jar` 返回 403 `Forbidden`**（任何仓库的 jar 都一样，不是我们文件的问题）。所以配置文件和 jar 必须分开托管：
+
+| 文件 | 推荐地址 | 说明 |
+|---|---|---|
+| `interface.json` | `https://xueyang1985.github.io/my/dist/interface.json` | Pages，国内一般可直连 |
+| （备用）| `https://cdn.jsdelivr.net/gh/xueyang1985/my@main/dist/interface.json` | jsDelivr，速度好但有缓存 |
+| `spider.jar` | `https://xueyang1985.github.io/my/dist/spider.jar` | **只能用 Pages 或反代** |
+
+所以 `my.json` 里加了 `spider_base`，spider 字段生成时自动指向 Pages；配置文件本身三条通道随便挑：
 
 ```
-https://cdn.jsdelivr.net/gh/<用户>/<仓库>@main/dist/interface.json
+# 主用（Pages）
+https://xueyang1985.github.io/my/dist/interface.json
+# 备用 1（jsDelivr，对 json 有效，对 jar 无效）
+https://cdn.jsdelivr.net/gh/xueyang1985/my@main/dist/interface.json
+# 备用 2（GitHub 加速前缀）
+https://gh-proxy.com/https://raw.githubusercontent.com/xueyang1985/my/main/dist/interface.json
 ```
 
-备用（GitHub 加速前缀）：
+如果哪天 Pages 在国内变慢，把 `my.json` 里的 `spider_base` 改成 githack 风格的反代，或者直接把 jar 挂到自己的对象存储，改一行即可。
 
-```
-https://ghfast.top/https://raw.githubusercontent.com/<用户>/<仓库>/main/dist/interface.json
-https://gh-proxy.com/https://raw.githubusercontent.com/<用户>/<仓库>/main/dist/interface.json
-```
-
-注意：
-
-- jsDelivr 对 `.json` 有缓存（几分钟~12 小时）。急看新版加参数 `?v=2026122111`，或用 commit 固定 `@<sha>/dist/interface.json`。
-- 备用前缀只影响 `interface.json` 的取用，`spider` 那条仍走 jsDelivr，主备互不牵连。
-- 该配置的 `lives` / `danmaku` 走 `127.0.0.1:5266`，是 **WebHomeTV / 蜂蜜影视（FongMi）系壳**的内置服务；换老旧白壳点播能用、直播和弹幕会缺。
-
----
+> Pages 有两点硬要求，缺一个就报 `Page build failed`：① 仓库 Settings → Pages 里开启（我已用 API 帮你开了，source = main / 根目录）；② 根目录必须有 `.nojekyll` 空文件，否则 Jekyll 会处理二进制和 json 导致构建失败。
 
 ## 六、更新频率与「保活」
 
@@ -179,7 +185,8 @@ https://gh-proxy.com/https://raw.githubusercontent.com/<用户>/<仓库>/main/di
 3. **md5 必须同步**。改 jar 不重算 md5 = 所有 `csp_*` 站点变灰。脚本用实际文件哈希写回。
 4. **聚合不是越多越好**。跨源合并的 `csp_*` 站点如果不在你的 jar 里，就是死站点——这是脚本要白名单过滤的原因，别手动把它们塞回去。
 5. **合规**：镜像+聚合是二次分发别人的接口。上游可能加 UA 白名单/签名，届时你的定时任务会开始 100% 失败（脚本会保留旧版、给 warning，不会毁掉仓库）。所以多源 + `last-good.json` 才是长期可用的关键。
-6. **仓库体积**：jar 2.86MB 没问题（仓库建议 <100MB、jsDelivr 单文件上限 20MB）。上游哪天涨到几十兆，改成传 Release 再从 Release 取直链。
+6. **jsDelivr 不服务 `.jar`**：`cdn.jsdelivr.net/gh/.../spider.jar` 一律 403。jar 只能走 Pages / raw+反代 / 对象存储。这条踩过一次，写在这里省你半天。
+7. **仓库体积**：jar 2.86MB 没问题（仓库建议 <100MB、jsDelivr 单文件上限 20MB）。上游哪天涨到几十兆，改成传 Release 再从 Release 取直链。
 
 ---
 
