@@ -234,7 +234,8 @@ def mirror_assets(sites: list[dict], prefixes: list[dict], base_out: str, ua: st
             for item in prefixes:
                 pre = item["prefix"]
                 if head.startswith(pre):
-                    rel = head[len(pre):].split("?")[0]
+                    # 注意：head 可能已被百分号编码，落盘必须用解码后的真实文件名
+                    rel = urllib.parse.unquote(head[len(pre):].split("?")[0])
                     remote_map[head] = (item.get("slug") or "misc", rel)
                     break
 
@@ -282,6 +283,20 @@ def mirror_assets(sites: list[dict], prefixes: list[dict], base_out: str, ua: st
             head, sep, tail = pick_head(v)
             if head in local_url:
                 s[f] = local_url[head] + sep + tail
+
+    # 清理映射目录里已经不再被引用的文件（比如文件名从编码名纠正为真实名之后留下的残骸）
+    expected = {str(ASSETS / slug / Path(rel)) for _u, (slug, rel) in remote_map.items()}
+    removed = 0
+    for slug in {v[0] for v in remote_map.values()}:
+        base_dir = ASSETS / slug
+        if not base_dir.exists():
+            continue
+        for f in base_dir.rglob("*"):
+            if f.is_file() and str(f) not in expected:
+                f.unlink()
+                removed += 1
+    if removed:
+        log(f"  清理陈旧资源 {removed} 个")
 
     stats = {
         "files": len(remote_map),
