@@ -445,6 +445,23 @@ def main() -> int:
     sha = hashlib.sha256(payload.encode("utf-8")).hexdigest()
     now = datetime.now(CST)
 
+    # ---- 入口变体：同一个配置换不同托管前缀（例如整份走 gh-proxy 反代）
+    variants = opts.get("variants") or []
+    variant_payloads = {}
+    for v in variants:
+        frm, to = v.get("from"), v.get("to")
+        if not (v.get("file") and frm and to):
+            continue
+        raw = json.dumps(out, ensure_ascii=False, indent=1).replace(frm, to)
+        variant_payloads[v["file"]] = raw
+        log(f"生成变体 {v['file']}：{frm} → {to}")
+
+    variant_changed = False
+    for fname, body in variant_payloads.items():
+        fp = DIST / fname
+        if not fp.exists() or fp.read_text(encoding="utf-8").strip() != body.strip():
+            variant_changed = True
+
     meta_path = DIST / "meta.json"
     old_meta = {}
     if meta_path.exists():
@@ -452,7 +469,7 @@ def main() -> int:
             old_meta = json.loads(meta_path.read_text(encoding="utf-8"))
         except Exception:  # noqa: BLE001
             old_meta = {}
-    changed = old_meta.get("sha256") != sha
+    changed = old_meta.get("sha256") != sha or variant_changed
 
     direct = [u for u in [
         os.environ.get("PRIMARY_URL", ""),
@@ -487,6 +504,8 @@ def main() -> int:
         text = payload + "\n"
         (DIST / "interface.json").write_text(text, encoding="utf-8")
         (DIST / "last-good.json").write_text(text, encoding="utf-8")
+        for fname, body in variant_payloads.items():
+            (DIST / fname).write_text(body + "\n", encoding="utf-8")
         (HISTORY / f"{now:%Y%m%d-%H%M}.json").write_text(text, encoding="utf-8")
         olds = sorted(HISTORY.glob("*.json"))
         if len(olds) > keep:

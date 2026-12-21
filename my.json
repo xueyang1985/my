@@ -79,6 +79,13 @@
         "prefix": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/",
         "slug": "gao"
       }
+    ],
+    "variants": [
+      {
+        "file": "interface-proxy.json",
+        "from": "https://xueyang1985.github.io/my",
+        "to": "https://gh-proxy.com/https://raw.githubusercontent.com/xueyang1985/my/refs/heads/main"
+      }
     ]
   }
 }
