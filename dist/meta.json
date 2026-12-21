@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-21T13:18:14+0800",
- "version": 4,
- "sha256": "9cfa19a9f01488a7c6793ac1910b2e2b867fedb489342343dab5601674a10ebe",
+ "updated_at": "2026-12-21T13:32:47+0800",
+ "version": 8,
+ "sha256": "32377a3550b31c0c5989c1776a7777e20bbda975e3cc4637e2206a0cba2019c1",
  "sites_total": 349,
  "sites_primary": 101,
  "spider": "https://xueyang1985.github.io/my/dist/spider.jar;md5;322eb74e7c0bb9d768e690f13ece6af1",
@@ -18,11 +18,17 @@
    "skip_dup": 34
   }
  },
+ "assets": {
+  "files": 232,
+  "mirrored": 231,
+  "failed": 1,
+  "bytes": 3081375
+ },
  "sources_ok": [
   {
    "id": "moyuer-main1",
    "name": "摸鱼主用一 www.y456y.com",
-   "url": "https://www.y456y.com/",
+   "url": "http://www.y456y.com/",
    "sites": 101,
    "role": "primary"
   },

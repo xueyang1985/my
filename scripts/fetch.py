@@ -40,7 +40,7 @@ HISTORY = DIST / "history"
 CFG_CANDIDATES = [ROOT / "my.json", ROOT / "sources.json"]
 
 CST = timezone(timedelta(hours=8))
-PATHY = re.compile(r"^[.~/]?[\w./\-%\u4e00-\u9fa5]+\.(js|json|txt|m3u|jar|mjs)$", re.I)
+PATHY = re.compile(r'^[.~/]?[^\s"\'<>{}]+\.(js|json|txt|m3u|jar|mjs)$', re.I)  # 允许 [ ] ( ) 空格外的任意文件名
 
 
 def log(msg: str) -> None:
@@ -116,6 +116,18 @@ def validate(cfg, where: str) -> dict:
 
 
 # ---------------------------------------------------------------- 站内相对路径改写
+def encode_url(u: str) -> str:
+    """中文/空格文件名必须百分号编码，否则 jsDelivr 直接 400（实测 js/139影视.js 不编码=400，编码后 200）"""
+    if not isinstance(u, str) or not u.startswith("http"):
+        return u
+    if all(ord(c) < 128 for c in u):
+        return u
+    p = urllib.parse.urlsplit(u)
+    path = urllib.parse.quote(p.path, safe="/%:@!$&'()*+,;=~-._")
+    query = urllib.parse.quote(p.query, safe="=&%#+/:?@!$'()*,;~-._")
+    return urllib.parse.urlunsplit((p.scheme, p.netloc, path, query, p.fragment))
+
+
 def rewrite_paths(site: dict, base: str) -> dict:
     """把 ./lib/x.js → https://cdn/.../lib/x.js，否则换到别人仓库里就 404"""
     if not base:
@@ -123,8 +135,16 @@ def rewrite_paths(site: dict, base: str) -> dict:
     for field in ("api", "ext", "jar", "logo", "icon"):
         v = site.get(field)
         if isinstance(v, str) and v and not v.startswith(("http://", "https://", "csp_", "js:", "py:")):
-            if PATHY.match(v.strip()):
-                site[field] = urllib.parse.urljoin(base, v.strip().lstrip("./") if v.strip().startswith("./") else v.strip())
+            # ext 常见复合格式：./json/x.json$$$1 或 ./lib/token.json$$$https://...$$$1，只改写第一段
+            head, sep, tail = v.partition("$$$")
+            if PATHY.match(head.strip()):
+                joined = urllib.parse.urljoin(
+                    base, head.strip().lstrip("./") if head.strip().startswith("./") else head.strip()
+                )
+                site[field] = joined + sep + tail
+    for field in ("api", "ext", "jar", "logo", "icon"):
+        if isinstance(site.get(field), str):
+            site[field] = encode_url(site[field])
     return site
 
 
@@ -186,6 +206,90 @@ def merge(primary: dict, others: list[tuple[dict, str]], allowed_csp: set[str]) 
         stats[name] = {"added": added, "skip_csp": dropped_csp, "skip_dup": dropped_dup}
         log(f"  + {name}: 新增 {added}，丢弃 csp 不匹配 {dropped_csp}，重复 {dropped_dup}")
     return out, stats
+
+
+# ---------------------------------------------------------------- 外部资源镜像（自持化）
+ASSETS = ROOT / "assets"
+
+
+def mirror_assets(sites: list[dict], prefixes: list[dict], base_out: str, ua: str, timeout: int, retries: int) -> tuple[list[dict], dict]:
+    """把聚合站点引用的外部 js/json 搬进自己仓库，并把 api/ext 改成指向自己的地址。
+    下载失败的文件保留原外链（不会因此把站点搞坏）。"""
+    from concurrent.futures import ThreadPoolExecutor
+
+    if not prefixes or not base_out:
+        return sites, {}
+
+    def pick_head(v: str) -> tuple[str, str, str]:
+        head, sep, tail = v.partition("$$$")
+        return head.strip(), sep, tail
+
+    remote_map: dict[str, tuple[str, str]] = {}
+    for s in sites:
+        for f in ("api", "ext", "jar"):
+            v = s.get(f)
+            if not isinstance(v, str) or not v.startswith("http"):
+                continue
+            head, _, _ = pick_head(v)
+            for item in prefixes:
+                pre = item["prefix"]
+                if head.startswith(pre):
+                    rel = head[len(pre):].split("?")[0]
+                    remote_map[head] = (item.get("slug") or "misc", rel)
+                    break
+
+    if not remote_map:
+        log("没有需要镜像的外部资源")
+        return sites, {}
+
+    log(f"外部资源镜像：共 {len(remote_map)} 个文件")
+
+    def fetch_one(item):
+        url, (slug, rel) = item
+        safe_rel = Path(rel.replace("\\", "/"))
+        dest = ASSETS / slug / safe_rel
+        try:
+            data, _ = http_get(url, ua, timeout, retries, binary=True)
+            if not data:
+                raise ValueError("空文件")
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            old = dest.read_bytes() if dest.exists() else None
+            if old != data:
+                dest.write_bytes(data)
+            return url, {"local": str(dest.relative_to(ROOT)), "size": len(data),
+                         "sha256": hashlib.sha256(data).hexdigest()[:16], "changed": old != data}
+        except Exception as e:  # noqa: BLE001
+            return url, {"error": str(e)[:80]}
+
+    results = {}
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        for url, meta in ex.map(fetch_one, list(remote_map.items())):
+            results[url] = meta
+
+    ok = {u: m for u, m in results.items() if "error" not in m}
+    log(f"  成功 {len(ok)} / 失败 {len(results) - len(ok)}（失败的保留原外链）")
+
+    local_url = {}
+    for url, (slug, rel) in remote_map.items():
+        if url in ok:
+            local_url[url] = f"{base_out}/assets/{slug}/{urllib.parse.quote(rel, safe='/')}"
+
+    for s in sites:
+        for f in ("api", "ext", "jar"):
+            v = s.get(f)
+            if not isinstance(v, str) or not v.startswith("http"):
+                continue
+            head, sep, tail = pick_head(v)
+            if head in local_url:
+                s[f] = local_url[head] + sep + tail
+
+    stats = {
+        "files": len(remote_map),
+        "mirrored": len(ok),
+        "failed": len(results) - len(ok),
+        "bytes": sum(m["size"] for m in ok.values()),
+    }
+    return sites, stats
 
 
 # ---------------------------------------------------------------- spider 镜像
@@ -263,6 +367,8 @@ def main() -> int:
     do_mirror = flag("MIRROR_SPIDER", bool(opts.get("mirror_spider", True)))
     do_rewrite = bool(opts.get("aggregate_relrewrite", True))
     want_heartbeat = bool(opts.get("heartbeat", True))
+    do_assets = flag("MIRROR_ASSETS", bool(opts.get("mirror_assets", False)))
+    asset_prefixes = opts.get("asset_prefixes") or []
     check_all = flag("CHECK_ALL", False)
     first_ok_only = flag("FIRST_OK_ONLY", bool(opts.get("first_ok_only", True)))
 
@@ -311,6 +417,12 @@ def main() -> int:
     out, merge_stats = merge(primary, others, allowed_csp)
     log(f"聚合结果：{len(primary['sites'])} → {len(out['sites'])} 个站点")
 
+    asset_stats = {}
+    if do_assets and not args.dry_run:
+        asset_base = (os.environ.get("SPIDER_BASE") or str(opts.get("spider_base", "")).rstrip("/")
+                      or f"https://cdn.jsdelivr.net/gh/{os.environ.get('GH_OWNER','OWNER')}/{os.environ.get('GH_REPO','REPO')}@{os.environ.get('GH_BRANCH','main')}")
+        out["sites"], asset_stats = mirror_assets(out["sites"], asset_prefixes, asset_base, ua, timeout, retries)
+
     if do_mirror and not args.dry_run:
         out = mirror_spider(out, ua, timeout, retries)
 
@@ -343,6 +455,7 @@ def main() -> int:
         "spider": out.get("spider", ""),
         "spider_md5": out.get("spider", "").split(";md5;")[-1] if ";md5;" in out.get("spider", "") else "",
         "merge": merge_stats,
+        "assets": asset_stats,
         "sources_ok": ok_sources,
         "sources_failed": failed,
         "direct_urls": direct,
