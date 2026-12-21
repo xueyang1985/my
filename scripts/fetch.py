@@ -260,15 +260,20 @@ def mirror_assets(sites: list[dict], prefixes: list[dict], base_out: str, ua: st
             return url, {"local": str(dest.relative_to(ROOT)), "size": len(data),
                          "sha256": hashlib.sha256(data).hexdigest()[:16], "changed": old != data}
         except Exception as e:  # noqa: BLE001
+            if dest.exists() and dest.stat().st_size > 0:
+                return url, {"local": str(dest.relative_to(ROOT)), "size": dest.stat().st_size,
+                             "sha256": hashlib.sha256(dest.read_bytes()).hexdigest()[:16],
+                             "changed": False, "stale": True}
             return url, {"error": str(e)[:80]}
 
     results = {}
-    with ThreadPoolExecutor(max_workers=8) as ex:
+    with ThreadPoolExecutor(max_workers=4) as ex:
         for url, meta in ex.map(fetch_one, list(remote_map.items())):
             results[url] = meta
 
     ok = {u: m for u, m in results.items() if "error" not in m}
-    log(f"  成功 {len(ok)} / 失败 {len(results) - len(ok)}（失败的保留原外链）")
+    stale = sum(1 for m in ok.values() if m.get("stale"))
+    log(f"  成功 {len(ok)} / 失败 {len(results) - len(ok)}（失败但已有本地副本的用本地 {stale} 个，其余保留原外链）")
 
     local_url = {}
     for url, (slug, rel) in remote_map.items():
