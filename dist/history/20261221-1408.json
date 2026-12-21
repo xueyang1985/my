@@ -1,5 +1,5 @@
 {
- "spider": "https://cdn.jsdelivr.net/gh/testuser/moyuer-api@main/dist/spider.jar;md5;322eb74e7c0bb9d768e690f13ece6af1",
+ "spider": "https://xueyang1985.github.io/my/dist/spider.jar;md5;322eb74e7c0bb9d768e690f13ece6af1",
  "logo": "https://modelscope-resouces.oss-cn-zhangjiakou.aliyuncs.com/avatar%2Ff5309172-1af6-4c4f-a1c5-a4773a1cc718.gif",
  "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
  "danmaku": "http://127.0.0.1:5266/danmu/webhtv?name={name}&episode={episode}",
@@ -1184,8 +1184,8 @@
    "key": "drpy_js_豆瓣",
    "name": "搜索 | 豆瓣[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/drpy.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/drpy.js",
    "searchable": 1,
    "quickSearch": 0,
    "changeable": 0
@@ -1194,9 +1194,9 @@
    "key": "drpy_js_磁力熊搜索",
    "name": "搜索 | 磁力熊[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "indexs": 1,
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/cilixiong.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/cilixiong.js",
    "searchable": 0,
    "quickSearch": 0,
    "changeable": 1
@@ -1209,17 +1209,17 @@
    "changeable": 1,
    "quickSearch": 0,
    "filterable": 0,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/lf_search3_min.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/lf_search3_min.js"
   },
   {
    "key": "drpy_js_荐片",
    "name": "影视 | 荐片[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/荐片.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E8%8D%90%E7%89%87.js",
    "timeout": 30
   },
   {
@@ -1230,14 +1230,14 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/lf_p2p2_min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/lf_p2p2_min.js",
    "timeout": 30
   },
   {
    "key": "lf_js_lf_live",
    "name": "电视 | 直播[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/lf_live_min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/lf_live_min.js",
    "style": {
     "type": "oval"
    },
@@ -1245,7 +1245,7 @@
    "changeable": 0,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/lf_live.txt"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/lf_live.txt"
   },
   {
    "key": "荐片弹幕版",
@@ -1255,7 +1255,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "./json/jianpian.json$$$1",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/json/jianpian.json$$$1",
    "timeout": 60
   },
   {
@@ -1266,609 +1266,609 @@
    "searchable": 1,
    "changeable": 1,
    "timeout": 60,
-   "ext": "./lib/token.json$$$https://www.66ss.org$$$1"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/lib/token.json$$$https://www.66ss.org$$$1"
   },
   {
    "key": "drpy_js_酷云77",
    "name": "影视 | 酷云77[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/酷云77.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E9%85%B7%E4%BA%9177.js"
   },
   {
    "key": "drpy_js_快看",
    "name": "影视 | 快看[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/快看.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%BF%AB%E7%9C%8B.js"
   },
   {
    "key": "drpy_js_爱看",
    "name": "影视 | 爱看[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/爱看.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%88%B1%E7%9C%8B.js"
   },
   {
    "key": "drpy_js_低端",
    "name": "影视 | 低端[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/ddys_d.js"
   },
   {
    "key": "drpy_js_南瓜影视",
    "name": "影视 | 南瓜影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/南瓜影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%8D%97%E7%93%9C%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_Auete",
    "name": "影视 | Auete[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/Auete.js"
   },
   {
    "key": "drpy_js_cokemv",
    "name": "影视 | cokemv[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/cokemv.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/cokemv.js"
   },
   {
    "key": "drpy_js_LIBVIO",
    "name": "影视 | LIBVIO[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/LIBVIO.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/LIBVIO.js"
   },
   {
    "key": "drpy_js_voflix",
    "name": "影视 | voflix[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/voflix.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/voflix.js"
   },
   {
    "key": "drpy_js_两个BT",
    "name": "影视 | 两个BT[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/两个BT.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E4%B8%A4%E4%B8%AABT.js"
   },
   {
    "key": "drpy_js_量子影视",
    "name": "影视 | 量子影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/量子影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E9%87%8F%E5%AD%90%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_农民",
    "name": "影视 | 农民影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/农民影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%86%9C%E6%B0%91%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_在线之家",
    "name": "影视 | 在线之家[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/在线之家.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%9C%A8%E7%BA%BF%E4%B9%8B%E5%AE%B6.js"
   },
   {
    "key": "drpy_js_量子资源",
    "name": "影视 | 量子资源[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/量子资源.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E9%87%8F%E5%AD%90%E8%B5%84%E6%BA%90.js"
   },
   {
    "key": "drpy_js_369影视",
    "name": "影视 | 369影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/369影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/369%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_热播库",
    "name": "影视 | 热播库[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/热播库.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%83%AD%E6%92%AD%E5%BA%93.js"
   },
   {
    "key": "drpy_js_蛋蛋剧",
    "name": "影视 | 蛋蛋剧[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/蛋蛋剧.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E8%9B%8B%E8%9B%8B%E5%89%A7.js"
   },
   {
    "key": "drpy_js_B站影视",
    "name": "影视 | B站影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/B站影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/B%E7%AB%99%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_凌云影视",
    "name": "影视 | 凌云影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/凌云影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%87%8C%E4%BA%91%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_孜然影视",
    "name": "影视 | 孜然影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/孜然影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%AD%9C%E7%84%B6%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_我爱跟剧",
    "name": "影视 | 我爱跟剧[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/我爱跟剧.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E6%88%91%E7%88%B1%E8%B7%9F%E5%89%A7.js"
   },
   {
    "key": "drpy_js_干饭影视",
    "name": "影视 | 干饭影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/干饭影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%B9%B2%E9%A5%AD%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_秋霞影视",
    "name": "影视 | 秋霞影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/秋霞影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%A7%8B%E9%9C%9E%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_阿布影院",
    "name": "影视 | 阿布影院[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/阿布影院.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E9%98%BF%E5%B8%83%E5%BD%B1%E9%99%A2.js"
   },
   {
    "key": "drpy_js_电影先生",
    "name": "影视 | 电影先生[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/电影先生.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%94%B5%E5%BD%B1%E5%85%88%E7%94%9F.js"
   },
   {
    "key": "drpy_js_落攻阁影视",
    "name": "影视 | 落攻阁影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/落攻阁影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E8%90%BD%E6%94%BB%E9%98%81%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_69美剧",
    "name": "影视 | 69美剧[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/69美剧.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/69%E7%BE%8E%E5%89%A7.js"
   },
   {
    "key": "drpy_js_兄弟影视",
    "name": "影视 | 兄弟影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/兄弟影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%85%84%E5%BC%9F%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_4k剧院",
    "name": "影视 | 4k剧院[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/4k剧院.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/4k%E5%89%A7%E9%99%A2.js"
   },
   {
    "key": "drpy_js_爱迪影视",
    "name": "影视 | 爱迪影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/爱迪影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/%E7%88%B1%E8%BF%AA%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_539影视",
    "name": "影视 | 539影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/539影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/539%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_333影视",
    "name": "影视 | 333影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/333影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/333%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_996影视",
    "name": "影视 | 996影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/996影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/996%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_188影视",
    "name": "影视 | 188影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/188影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/188%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_哔嘀影视",
    "name": "影视 | 哔嘀影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/哔嘀影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%93%94%E5%98%80%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_7喜影院",
    "name": "影视 | 7喜影院[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/7喜影院.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/7%E5%96%9C%E5%BD%B1%E9%99%A2.js"
   },
   {
    "key": "drpy_js_18哈",
    "name": "影视 | 18哈[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/18哈.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/18%E5%93%88.js"
   },
   {
    "key": "drpy_js_567电影院",
    "name": "影视 | 567电影院[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/567电影院.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/567%E7%94%B5%E5%BD%B1%E9%99%A2.js"
   },
   {
    "key": "drpy_js_Fun4K",
    "name": "影视 | Fun4K[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/Fun4K.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/Fun4K.js"
   },
   {
    "key": "drpy_js_KOK影院",
    "name": "影视 | KOK影院[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/KOK影院.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/KOK%E5%BD%B1%E9%99%A2.js"
   },
   {
    "key": "drpy_js_TVB云播",
    "name": "影视 | TVB云播[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/TVB云播.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/TVB%E4%BA%91%E6%92%AD.js"
   },
   {
    "key": "drpy_js_UrleBird[飞]",
    "name": "影视 | UrleBird[飞][js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/UrleBird[飞].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/UrleBird%5B%E9%A3%9E%5D.js"
   },
   {
    "key": "drpy_js_爱看影院",
    "name": "影视 | 爱看影院[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/爱看影院.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%88%B1%E7%9C%8B%E5%BD%B1%E9%99%A2.js"
   },
   {
    "key": "drpy_js_北川影视",
    "name": "影视 | 北川影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/北川影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%8C%97%E5%B7%9D%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_尘落影视",
    "name": "影视 | 尘落影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/尘落影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%B0%98%E8%90%BD%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_达达龟",
    "name": "影视 | 达达龟[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/达达龟.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E8%BE%BE%E8%BE%BE%E9%BE%9F.js"
   },
   {
    "key": "drpy_js_蛋蛋赞",
    "name": "影视 | 蛋蛋赞[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/蛋蛋赞.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E8%9B%8B%E8%9B%8B%E8%B5%9E.js"
   },
   {
    "key": "drpy_js_多瑙影视",
    "name": "影视 | 多瑙影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/多瑙影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%A4%9A%E7%91%99%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_剧迷su",
    "name": "影视 | 剧迷su[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/剧迷su.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%89%A7%E8%BF%B7su.js"
   },
   {
    "key": "drpy_js_看韩剧",
    "name": "影视 | 看韩剧[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/看韩剧.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%9C%8B%E9%9F%A9%E5%89%A7.js"
   },
   {
    "key": "drpy_js_看了么",
    "name": "影视 | 看了么[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/看了么.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%9C%8B%E4%BA%86%E4%B9%88.js"
   },
   {
    "key": "drpy_js_蓝光影院",
    "name": "影视 | 蓝光影院[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/蓝光影院.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E8%93%9D%E5%85%89%E5%BD%B1%E9%99%A2.js"
   },
   {
    "key": "drpy_js_首播影院",
    "name": "影视 | 首播影院[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/首播影院.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/%E9%A6%96%E6%92%AD%E5%BD%B1%E9%99%A2.js"
   },
   {
    "key": "drpy_js_小白菜电影",
    "name": "影视 | 小白菜电影[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/小白菜电影.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%B0%8F%E7%99%BD%E8%8F%9C%E7%94%B5%E5%BD%B1.js"
   },
   {
    "key": "drpy_js_影视工场",
    "name": "影视 | 影视工场[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/影视工场.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%BD%B1%E8%A7%86%E5%B7%A5%E5%9C%BA.js"
   },
   {
    "key": "drpy_js_影视之家[V2]",
    "name": "影视 | 影视之家[V2][js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/影视之家[V2].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%BD%B1%E8%A7%86%E4%B9%8B%E5%AE%B6%5BV2%5D.js"
   },
   {
    "key": "drpy_js_悠久影院",
    "name": "影视 | 悠久影院[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/悠久影院.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E6%82%A0%E4%B9%85%E5%BD%B1%E9%99%A2.js"
   },
   {
    "key": "drpy_js_中国人线上看",
    "name": "影视 | 中国人线上看[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/中国人线上看.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%BA%BF%E4%B8%8A%E7%9C%8B.js"
   },
   {
    "key": "drpy_js_555电影[V2]",
    "name": "影视 | 555电影[V2]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/555电影[V2].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/555%E7%94%B5%E5%BD%B1%5BV2%5D.js"
   },
   {
    "key": "drpy_js_69美剧[V2]",
    "name": "影视 | 69美剧[V2]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/69美剧[V2].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/69%E7%BE%8E%E5%89%A7%5BV2%5D.js"
   },
   {
    "key": "drpy_js_cokemv[V2]",
    "name": "影视 | cokemv[V2]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/cokemv[V2].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/cokemv%5BV2%5D.js"
   },
   {
    "key": "drpy_js_UM电影[V2]",
    "name": "影视 | UM电影[V2]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/UM电影[V2].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/UM%E7%94%B5%E5%BD%B1%5BV2%5D.js"
   },
   {
    "key": "drpy_js_爱迪[V2]",
    "name": "影视 | 爱迪[V2][js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/爱迪[V2].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%88%B1%E8%BF%AA%5BV2%5D.js"
   },
   {
    "key": "drpy_js_宝片[V2]",
    "name": "影视 | 宝片[V2]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/宝片[V2].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%AE%9D%E7%89%87%5BV2%5D.js"
   },
   {
    "key": "drpy_js_刺桐[V2]",
    "name": "影视 | 刺桐[V2][js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/刺桐[V2].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%88%BA%E6%A1%90%5BV2%5D.js"
   },
   {
    "key": "drpy_js_咕噜[V2]",
    "name": "影视 | 咕噜[V2]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/咕噜[V2].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%92%95%E5%99%9C%5BV2%5D.js"
   },
   {
    "key": "drpy_js_吼吼[V2]",
    "name": "影视 | 吼吼[V2]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/吼吼[V2].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%90%BC%E5%90%BC%5BV2%5D.js"
   },
   {
    "key": "drpy_js_曲奇影视[V2]",
    "name": "影视 | 曲奇影视[V2]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/曲奇影视[V2].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E6%9B%B2%E5%A5%87%E5%BD%B1%E8%A7%86%5BV2%5D.js"
   },
   {
    "key": "drpy_js_影探[V2]",
    "name": "影视 | 影探[V2]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/影探[V2].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%BD%B1%E6%8E%A2%5BV2%5D.js"
   },
   {
    "key": "drpy_js_北极狐[V2]",
    "name": "影视 | 北极狐[V2]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/北极狐[V2].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%8C%97%E6%9E%81%E7%8B%90%5BV2%5D.js"
   },
   {
    "key": "drpy_js_大米星球[V2]",
    "name": "影视 | 大米星球[V2]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/大米星球[V2].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%A4%A7%E7%B1%B3%E6%98%9F%E7%90%83%5BV2%5D.js"
   },
   {
    "key": "drpy_js_奈飞狗[V2]",
    "name": "影视 | 奈飞狗[V2]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/奈飞狗[V2].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%A5%88%E9%A3%9E%E7%8B%97%5BV2%5D.js"
   },
   {
    "key": "drpy_js_思古影视[V2]",
    "name": "影视 | 思古影视[V2]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/思古影视[V2].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E6%80%9D%E5%8F%A4%E5%BD%B1%E8%A7%86%5BV2%5D.js"
   },
   {
    "key": "drpy_js_映迷[V2]",
    "name": "影视 | 映迷[V2]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/映迷[V2].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E6%98%A0%E8%BF%B7%5BV2%5D.js"
   },
   {
    "key": "drpy_js_美益达[V2]",
    "name": "影视 | 美益达[V2]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/美益达[V2].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%BE%8E%E7%9B%8A%E8%BE%BE%5BV2%5D.js"
   },
   {
    "key": "drpy_js_落攻阁影视[V2]",
    "name": "影视 | 落攻阁影视[V2]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/落攻阁影视[V2].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E8%90%BD%E6%94%BB%E9%98%81%E5%BD%B1%E8%A7%86%5BV2%5D.js"
   },
   {
    "key": "drpy_js_西门[V2]",
    "name": "影视 | 西门[V2]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/西门[V2].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/%E8%A5%BF%E9%97%A8%5BV2%5D.js"
   },
   {
    "key": "drpy_js_路人甲[V2]",
    "name": "影视 | 路人甲[V2]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/路人甲[V2].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E8%B7%AF%E4%BA%BA%E7%94%B2%5BV2%5D.js"
   },
   {
    "key": "drpy_js_鑫鑫[V2]",
    "name": "影视 | 鑫鑫[V2]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/鑫鑫[V2].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E9%91%AB%E9%91%AB%5BV2%5D.js"
   },
   {
    "key": "drpy_js_360影视",
    "name": "官源 | 360[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/360影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/360%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_百忙无果",
    "name": "官源 | 芒果[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/百忙无果.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%99%BE%E5%BF%99%E6%97%A0%E6%9E%9C.js"
   },
   {
    "key": "drpy_js_腾云驾雾",
    "name": "官源 | 腾讯[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/腾云驾雾.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E8%85%BE%E4%BA%91%E9%A9%BE%E9%9B%BE.js"
   },
   {
    "key": "drpy_js_奇珍异兽",
    "name": "官源 | 爱奇艺[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/奇珍异兽.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%A5%87%E7%8F%8D%E5%BC%82%E5%85%BD.js"
   },
   {
    "key": "drpy_js_菜狗",
    "name": "官源 | 搜狗[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/菜狗.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E8%8F%9C%E7%8B%97.js"
   },
   {
    "key": "drpy_js_优酷",
    "name": "官源 | 优酷[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/优酷.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E4%BC%98%E9%85%B7.js"
   },
   {
    "key": "drpy_js_4KHDR",
    "name": "磁力 | 4KHDR[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/4khdr.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/4khdr.js",
    "playerType": "1",
    "searchable": 1,
    "quickSearch": 1,
@@ -1879,8 +1879,8 @@
    "key": "drpy_js_极影网",
    "name": "磁力 | 极影网[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/jiyingw.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/jiyingw.js",
    "playerType": "1",
    "searchable": 1,
    "quickSearch": 1,
@@ -1891,8 +1891,8 @@
    "key": "drpy_js_MP4US",
    "name": "磁力 | MP4电影[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/mp4us.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/mp4us.js",
    "playerType": "1",
    "searchable": 1,
    "quickSearch": 1,
@@ -1903,8 +1903,8 @@
    "key": "drpy_js_电影港",
    "name": "磁力 | 电影港[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/dygang.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/dygang.js",
    "playerType": "1",
    "searchable": 1,
    "quickSearch": 1,
@@ -1915,8 +1915,8 @@
    "key": "drpy_js_kuba",
    "name": "磁力 | 酷吧[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/kuba.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/kuba.js",
    "quickSearch": 1,
    "changeable": 1,
    "timeout": 30
@@ -1925,8 +1925,8 @@
    "key": "drpy_js_xb6v",
    "name": "磁力 | 新版6v[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/xb6v.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/xb6v.js",
    "playerType": "1",
    "searchable": 1,
    "quickSearch": 1,
@@ -1937,8 +1937,8 @@
    "key": "drpy_js_美剧迷",
    "name": "磁力 | 美剧迷[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/meijumi.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/meijumi.js",
    "quickSearch": 1,
    "changeable": 1,
    "timeout": 30
@@ -1947,8 +1947,8 @@
    "key": "drpy_js_ddys",
    "name": "影视 | 低端影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/ddys.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/ddys.js",
    "quickSearch": 1,
    "changeable": 1,
    "timeout": 30
@@ -1957,8 +1957,8 @@
    "key": "drpy_js_tzfile",
    "name": "影视 | 团长影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/tzfile.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/tzfile.js",
    "quickSearch": 1,
    "changeable": 1,
    "timeout": 30
@@ -1967,8 +1967,8 @@
    "key": "drpy_js_dydhhy",
    "name": "影视 | dydhhy[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/dydhhy.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/dydhhy.js",
    "quickSearch": 1,
    "changeable": 1,
    "timeout": 30
@@ -1977,8 +1977,8 @@
    "key": "drpy_js_97tvs",
    "name": "影视 | 97tvs[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/97tvs.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/97tvs.js",
    "quickSearch": 1,
    "changeable": 1,
    "timeout": 30
@@ -1987,8 +1987,8 @@
    "key": "drpy_js_rrdyw",
    "name": "影视 | rrdyw[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/rrdyw.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/rrdyw.js",
    "quickSearch": 1,
    "changeable": 1,
    "timeout": 30
@@ -1997,8 +1997,8 @@
    "key": "drpy_js_校长影视",
    "name": "夸克 | 校长影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/xzys.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/xzys.js",
    "quickSearch": 1,
    "changeable": 1,
    "timeout": 30
@@ -2007,8 +2007,8 @@
    "key": "drpy_js_yyets",
    "name": "夸克 | 人人影视搜[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/yyets.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/yyets.js",
    "quickSearch": 1,
    "changeable": 1,
    "timeout": 30
@@ -2017,8 +2017,8 @@
    "key": "drpy_js_奇妙搜[夸]",
    "name": "夸克 | 奇妙搜[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/qimiao.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/qimiao.js",
    "quickSearch": 1,
    "changeable": 1,
    "timeout": 30
@@ -2027,8 +2027,8 @@
    "key": "drpy_js_愛盤搜",
    "name": "夸克 | 爱盘搜[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/aipanso.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/aipanso.js",
    "quickSearch": 1,
    "changeable": 1,
    "timeout": 30
@@ -2037,8 +2037,8 @@
    "key": "drpy_js_趣盤搜",
    "name": "夸克 | 趣盘搜[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/funletu.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/funletu.js",
    "quickSearch": 1,
    "changeable": 1,
    "timeout": 30
@@ -2047,8 +2047,8 @@
    "key": "drpy_js_meow",
    "name": "影视 | meow搜[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/meow.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/meow.js",
    "quickSearch": 1,
    "changeable": 1,
    "timeout": 30
@@ -2057,954 +2057,954 @@
    "key": "drpy_js_磁力熊[磁]",
    "name": "磁力 | 磁力熊[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "ext": "./js/磁力熊[磁].js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%A3%81%E5%8A%9B%E7%86%8A%5B%E7%A3%81%5D.js",
    "timeout": 30
   },
   {
    "key": "drpy_js_6V新版[磁]",
    "name": "磁力 | 6V新版[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "ext": "./js/6V新版[磁].js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/6V%E6%96%B0%E7%89%88%5B%E7%A3%81%5D.js",
    "timeout": 30
   },
   {
    "key": "drpy_js_童趣",
    "name": "少儿 | 童趣[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "changeable": 0,
    "style": {
     "type": "rect",
     "ratio": 1.597
    },
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/童趣.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%AB%A5%E8%B6%A3.js"
   },
   {
    "key": "drpy_js_兔小贝",
    "name": "少儿 | 兔小贝[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "style": {
     "type": "rect",
     "ratio": 1.597
    },
    "changeable": 0,
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/兔小贝.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%85%94%E5%B0%8F%E8%B4%9D.js"
   },
   {
    "key": "drpy_js_有声绘本网",
    "name": "少儿 | 有声绘本[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "changeable": 0,
    "style": {
     "type": "rect",
     "ratio": 1
    },
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/有声绘本网.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E6%9C%89%E5%A3%B0%E7%BB%98%E6%9C%AC%E7%BD%91.js"
   },
   {
    "key": "drpy_js_我的哔哩",
    "name": "弹幕 | 哔哩合集[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "style": {
     "type": "rect",
     "ratio": 1.597
    },
    "changeable": 0,
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/我的哔哩.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E6%88%91%E7%9A%84%E5%93%94%E5%93%A9.js"
   },
   {
    "key": "drpy_js_哔哩直播",
    "name": "弹幕 | 哔哩直播[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "style": {
     "type": "rect",
     "ratio": 1.597
    },
    "changeable": 0,
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/哔哩直播.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%93%94%E5%93%A9%E7%9B%B4%E6%92%AD.js"
   },
   {
    "key": "drpy_js_哔哩影视",
    "name": "弹幕 | 哔哩影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "style": {
     "type": "rect",
     "ratio": 1.597
    },
    "changeable": 0,
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/哔哩影视.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%93%94%E5%93%A9%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_JustLive",
    "name": "弹幕 | JustLive[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "style": {
     "type": "rect",
     "ratio": 1.597
    },
    "changeable": 0,
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/JustLive.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/JustLive.js"
   },
   {
    "key": "drpy_js_斗鱼直播",
    "name": "直播 | 斗鱼[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "style": {
     "type": "rect",
     "ratio": 1.597
    },
    "changeable": 0,
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/斗鱼直播.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E6%96%97%E9%B1%BC%E7%9B%B4%E6%92%AD.js"
   },
   {
    "key": "drpy_js_虎牙直播",
    "name": "直播 | 虎牙[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "style": {
     "type": "rect",
     "ratio": 1.597
    },
    "changeable": 0,
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/虎牙直播.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E8%99%8E%E7%89%99%E7%9B%B4%E6%92%AD.js"
   },
   {
    "key": "drpy_js_310直播",
    "name": "体育 | 310直播[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "changeable": 0,
    "style": {
     "type": "rect",
     "ratio": 1
    },
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/310直播.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/310%E7%9B%B4%E6%92%AD.js"
   },
   {
    "key": "drpy_js_88看球",
    "name": "体育 | 88看球[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "changeable": 0,
    "style": {
     "type": "rect",
     "ratio": 1
    },
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/88看球.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/88%E7%9C%8B%E7%90%83.js"
   },
   {
    "key": "drpy_js_JRKAN直播",
    "name": "体育 | JRKAN直播[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy.min.js",
    "changeable": 0,
    "style": {
     "type": "rect",
     "ratio": 1
    },
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/JRKAN直播.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/JRKAN%E7%9B%B4%E6%92%AD.js"
   },
   {
    "key": "drpy_js_抓饭体育",
    "name": "体育 | 抓饭体育[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy.min.js",
    "changeable": 0,
    "style": {
     "type": "rect",
     "ratio": 1
    },
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/抓饭体育.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E6%8A%93%E9%A5%AD%E4%BD%93%E8%82%B2.js"
   },
   {
    "key": "drpy_js_好趣网",
    "name": "电视 | 好趣网[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "style": {
     "type": "rect",
     "ratio": 1.333
    },
    "changeable": 0,
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/好趣网.js"
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/%E5%A5%BD%E8%B6%A3%E7%BD%91.js"
   },
   {
    "key": "drpy_js_相声随身听",
    "name": "相声 | 相声随身听[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "changeable": 0,
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/相声随身听.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%9B%B8%E5%A3%B0%E9%9A%8F%E8%BA%AB%E5%90%AC.js"
   },
   {
    "key": "drpy_js_评书随身听",
    "name": "评书 | 评书随身听[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "changeable": 0,
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/评书随身听.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E8%AF%84%E4%B9%A6%E9%9A%8F%E8%BA%AB%E5%90%AC.js"
   },
   {
    "key": "drpy_js_武享吧",
    "name": "格斗 | 武享吧[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "changeable": 0,
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/武享吧.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E6%AD%A6%E4%BA%AB%E5%90%A7.js"
   },
   {
    "key": "drpy_js_Alist",
    "name": "网盘 | Alist[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/alist.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/alist.min.js",
    "changeable": 0,
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/alist.json"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/alist.json"
   },
   {
    "key": "drpy_js_58动漫",
    "name": "动漫 | 58动漫[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/58动漫.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/58%E5%8A%A8%E6%BC%AB.js"
   },
   {
    "key": "drpy_js_AGE动漫",
    "name": "动漫 | AGE动漫[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/AGE动漫.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/AGE%E5%8A%A8%E6%BC%AB.js"
   },
   {
    "key": "drpy_js_AnFuns",
    "name": "动漫 | AnFuns[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/AnFuns.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/AnFuns.js"
   },
   {
    "key": "drpy_js_Anime1动畫",
    "name": "动漫 | Anime1动畫[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/Anime1动畫.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/Anime1%E5%8A%A8%E7%95%AB.js"
   },
   {
    "key": "drpy_js_NT动漫",
    "name": "动漫 | NT动漫[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/NT动漫.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/NT%E5%8A%A8%E6%BC%AB.js"
   },
   {
    "key": "drpy_js_NyaFun",
    "name": "动漫 | NyaFun[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/NyaFun.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/NyaFun.js"
   },
   {
    "key": "drpy_js_爱弹幕",
    "name": "动漫 | 爱弹幕[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/爱弹幕.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%88%B1%E5%BC%B9%E5%B9%95.js"
   },
   {
    "key": "drpy_js_动漫岛",
    "name": "动漫 | 动漫岛[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/动漫岛.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%8A%A8%E6%BC%AB%E5%B2%9B.js"
   },
   {
    "key": "drpy_js_路漫漫",
    "name": "动漫 | 路漫漫[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/路漫漫.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E8%B7%AF%E6%BC%AB%E6%BC%AB.js"
   },
   {
    "key": "drpy_js_喵次元",
    "name": "影视 | 喵次元[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/喵次元.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%96%B5%E6%AC%A1%E5%85%83.js"
   },
   {
    "key": "drpy_js_奇米动漫",
    "name": "动漫 | 奇米动漫[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/奇米动漫.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%A5%87%E7%B1%B3%E5%8A%A8%E6%BC%AB.js"
   },
   {
    "key": "drpy_js_去看吧",
    "name": "动漫 | 去看吧[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/去看吧.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%8E%BB%E7%9C%8B%E5%90%A7.js"
   },
   {
    "key": "drpy_js_曲奇动漫",
    "name": "动漫 | 曲奇动漫[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/曲奇动漫.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E6%9B%B2%E5%A5%87%E5%8A%A8%E6%BC%AB.js"
   },
   {
    "key": "drpy_js_异世界动漫漫",
    "name": "动漫 | 异世界动漫[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/异世界动漫.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%BC%82%E4%B8%96%E7%95%8C%E5%8A%A8%E6%BC%AB.js"
   },
   {
    "key": "drpy_js_怡萱动漫",
    "name": "动漫 | 怡萱动漫[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/怡萱动漫.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E6%80%A1%E8%90%B1%E5%8A%A8%E6%BC%AB.js"
   },
   {
    "key": "drpy_js_A8音乐",
    "name": "音频 | A8音乐[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/A8音乐.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/A8%E9%9F%B3%E4%B9%90.js"
   },
   {
    "key": "drpy_js_DJ音乐",
    "name": "音频 | DJ音乐[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "changeable": 0,
    "style": {
     "type": "rect",
     "ratio": 1
    },
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/DJ音乐.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/DJ%E9%9F%B3%E4%B9%90.js"
   },
   {
    "key": "drpy_js_啦啦DJ",
    "name": "音频 | 啦啦DJ[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "changeable": 0,
    "style": {
     "type": "rect",
     "ratio": 1
    },
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/啦啦DJ.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%95%A6%E5%95%A6DJ.js"
   },
   {
    "key": "drpy_js_清风DJ",
    "name": "音频 | 清风DJ[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "changeable": 0,
    "style": {
     "type": "rect",
     "ratio": 1
    },
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/清风DJ.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E6%B8%85%E9%A3%8EDJ.js"
   },
   {
    "key": "drpy_js_广播迷FM",
    "name": "广播 | 广播迷FM[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "changeable": 0,
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/广播迷FM.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%B9%BF%E6%92%AD%E8%BF%B7FM.js"
   },
   {
    "key": "drpy_js_蜻蜓FM",
    "name": "广播 | 蜻蜓FM[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "changeable": 0,
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/蜻蜓FM.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E8%9C%BB%E8%9C%93FM.js"
   },
   {
    "key": "drpy_js_i275听书",
    "name": "听书 | i275听书[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "changeable": 0,
    "style": {
     "type": "rect",
     "ratio": 1
    },
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/i275听书.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/i275%E5%90%AC%E4%B9%A6.js"
   },
   {
    "key": "drpy_js_爱上你听书网",
    "name": "听书 | 爱上你听书[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "changeable": 0,
    "style": {
     "type": "rect",
     "ratio": 1
    },
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/爱上你听书网.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%88%B1%E4%B8%8A%E4%BD%A0%E5%90%AC%E4%B9%A6%E7%BD%91.js"
   },
   {
    "key": "drpy_js_博看听书",
    "name": "听书 | 博看听书[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "changeable": 0,
    "style": {
     "type": "rect",
     "ratio": 1
    },
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/博看听书.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%8D%9A%E7%9C%8B%E5%90%AC%E4%B9%A6.js"
   },
   {
    "key": "drpy_js_海洋听书",
    "name": "听书 | 海洋听书[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "changeable": 0,
    "style": {
     "type": "rect",
     "ratio": 1
    },
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/海洋听书.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E6%B5%B7%E6%B4%8B%E5%90%AC%E4%B9%A6.js"
   },
   {
    "key": "drpy_js_六月听书",
    "name": "听书 | 六月听书[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "changeable": 0,
    "style": {
     "type": "rect",
     "ratio": 1
    },
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/六月听书.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%85%AD%E6%9C%88%E5%90%AC%E4%B9%A6.js"
   },
   {
    "key": "drpy_js_有声小说",
    "name": "听书 | 有声小说[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "changeable": 0,
    "style": {
     "type": "rect",
     "ratio": 1
    },
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/有声小说吧.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E6%9C%89%E5%A3%B0%E5%B0%8F%E8%AF%B4%E5%90%A7.js"
   },
   {
    "key": "drpy_js_播客",
    "name": "聚合 | 播客[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/播客.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E6%92%AD%E5%AE%A2.js"
   },
   {
    "key": "drpy_js_短视频",
    "name": "聚合 | 短视频[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "changeable": 0,
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/短视频.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%9F%AD%E8%A7%86%E9%A2%91.js"
   },
   {
    "key": "drpy_js_酷6网",
    "name": "聚合 | 酷6网[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "changeable": 0,
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/酷6网.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E9%85%B76%E7%BD%91.js"
   },
   {
    "key": "drpy_js_网易公版影像",
    "name": "聚合 | 网易公版[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "changeable": 0,
    "style": {
     "type": "rect",
     "ratio": 1.597
    },
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/网易公版影像.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%BD%91%E6%98%93%E5%85%AC%E7%89%88%E5%BD%B1%E5%83%8F.js"
   },
   {
    "key": "drpy_js_爱车MV",
    "name": "MV | 爱车MV[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "changeable": 0,
    "style": {
     "type": "rect",
     "ratio": 1
    },
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/爱车MV.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%88%B1%E8%BD%A6MV.js"
   },
   {
    "key": "drpy_js_酷奇MV",
    "name": "MV | 酷奇[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "changeable": 0,
    "style": {
     "type": "rect",
     "ratio": 1
    },
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/酷奇MV.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E9%85%B7%E5%A5%87MV.js"
   },
   {
    "key": "drpy_js_爱看机器人",
    "name": "影视 | 爱看机器人[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/爱看机器人.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%88%B1%E7%9C%8B%E6%9C%BA%E5%99%A8%E4%BA%BA.js"
   },
   {
    "key": "drpy_js_ikanbot2",
    "name": "影视 | 爱看机器人2[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/ikanbot2.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/ikanbot2.js"
   },
   {
    "key": "drpy_js_ikanbot3",
    "name": "影视 | 爱看机器人3[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/ikanbot3.js"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/ikanbot3.js"
   },
   {
    "key": "drpy_js_jsapi2",
    "name": "影视 | 百度测试[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/jsapi2.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/jsapi2.js"
   },
   {
    "key": "drpy_js_139影视",
    "name": "影视 | 139影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/139影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/139%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_348电影网",
    "name": "影视 | 348电影网[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/348电影网.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/348%E7%94%B5%E5%BD%B1%E7%BD%91.js"
   },
   {
    "key": "drpy_js_4K电影网",
    "name": "影视 | 4K电影网[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/4K电影网.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/4K%E7%94%B5%E5%BD%B1%E7%BD%91.js"
   },
   {
    "key": "drpy_js_8号影院",
    "name": "影视 | 8号影院[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/8号影院.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/8%E5%8F%B7%E5%BD%B1%E9%99%A2.js"
   },
   {
    "key": "drpy_js_JangoIndex",
    "name": "影视 | JangoIndex[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/JangoIndex.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/JangoIndex.js"
   },
   {
    "key": "drpy_js_NY影院",
    "name": "影视 | NY影院[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/NY影院.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/NY%E5%BD%B1%E9%99%A2.js"
   },
   {
    "key": "drpy_js_被窝电影",
    "name": "影视 | 被窝电影[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/被窝电影.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E8%A2%AB%E7%AA%9D%E7%94%B5%E5%BD%B1.js"
   },
   {
    "key": "drpy_js_厂长资源",
    "name": "影视 | 厂长资源[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/厂长资源.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%8E%82%E9%95%BF%E8%B5%84%E6%BA%90.js"
   },
   {
    "key": "drpy_js_楚门影院",
    "name": "影视 | 楚门影院[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/楚门影院.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E6%A5%9A%E9%97%A8%E5%BD%B1%E9%99%A2.js"
   },
   {
    "key": "drpy_js_大米星球",
    "name": "影视 | 大米星球[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/大米星球.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%A4%A7%E7%B1%B3%E6%98%9F%E7%90%83.js"
   },
   {
    "key": "drpy_js_飞兔影视",
    "name": "影视 | 飞兔影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/飞兔影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E9%A3%9E%E5%85%94%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_海兔影院",
    "name": "影视 | 海兔影院[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/海兔影院.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E6%B5%B7%E5%85%94%E5%BD%B1%E9%99%A2.js"
   },
   {
    "key": "drpy_js_花猫TV",
    "name": "影视 | 花猫TV[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/花猫TV.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E8%8A%B1%E7%8C%ABTV.js"
   },
   {
    "key": "drpy_js_花屋影院",
    "name": "影视 | 花屋影院[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/花屋影院.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E8%8A%B1%E5%B1%8B%E5%BD%B1%E9%99%A2.js"
   },
   {
    "key": "drpy_js_开眼视频",
    "name": "影视 | 开眼视频[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/开眼视频.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%BC%80%E7%9C%BC%E8%A7%86%E9%A2%91.js"
   },
   {
    "key": "drpy_js_徕米TV",
    "name": "影视 | 徕米TV[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/徕米TV.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%BE%95%E7%B1%B3TV.js"
   },
   {
    "key": "drpy_js_乐鱼影视",
    "name": "影视 | 乐鱼影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/乐鱼影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E4%B9%90%E9%B1%BC%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_美剧网",
    "name": "影视 | 美剧网[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/美剧网.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%BE%8E%E5%89%A7%E7%BD%91.js"
   },
   {
    "key": "drpy_js_美视网",
    "name": "影视 | 美视网[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/美视网.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%BE%8E%E8%A7%86%E7%BD%91.js"
   },
   {
    "key": "drpy_js_米爱影视",
    "name": "影视 | 米爱影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/米爱影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%B1%B3%E7%88%B1%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_免费看",
    "name": "影视 | 免费看[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/免费看.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%85%8D%E8%B4%B9%E7%9C%8B.js"
   },
   {
    "key": "drpy_js_奈飞中文",
    "name": "影视 | 奈飞中文[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/奈飞中文.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%A5%88%E9%A3%9E%E4%B8%AD%E6%96%87.js"
   },
   {
    "key": "drpy_js_欧帝影院",
    "name": "影视 | 欧帝影院[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/欧帝影院.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E6%AC%A7%E5%B8%9D%E5%BD%B1%E9%99%A2.js"
   },
   {
    "key": "drpy_js_皮皮鸭",
    "name": "影视 | 皮皮鸭[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/皮皮鸭.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%9A%AE%E7%9A%AE%E9%B8%AD.js"
   },
   {
    "key": "drpy_js_朴樱影视",
    "name": "影视 | 朴樱影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/朴樱影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E6%9C%B4%E6%A8%B1%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_秋霞影院",
    "name": "影视 | 秋霞影院[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/秋霞.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%A7%8B%E9%9C%9E.js"
   },
   {
    "key": "drpy_js_热播之家",
    "name": "影视 | 热播之家[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/热播之家.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%83%AD%E6%92%AD%E4%B9%8B%E5%AE%B6.js"
   },
   {
    "key": "drpy_js_人人影视",
    "name": "影视 | 人人影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/人人影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E4%BA%BA%E4%BA%BA%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_骚火电影",
    "name": "影视 | 骚火电影[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/骚火电影.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E9%AA%9A%E7%81%AB%E7%94%B5%E5%BD%B1.js"
   },
   {
    "key": "drpy_js_时光影视",
    "name": "影视 | 时光影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/时光影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E6%97%B6%E5%85%89%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_思古影视",
    "name": "影视 | 思古影视",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/思古影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E6%80%9D%E5%8F%A4%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_私人影院",
    "name": "影视 | 私人影院[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/私人影院.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%A7%81%E4%BA%BA%E5%BD%B1%E9%99%A2.js"
   },
   {
    "key": "drpy_js_素白白",
    "name": "影视 | 素白白[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/素白白.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%B4%A0%E7%99%BD%E7%99%BD.js"
   },
   {
    "key": "drpy_js_网飞.TV",
    "name": "影视 | 网飞.TV[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/网飞.TV.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%BD%91%E9%A3%9E.TV.js"
   },
   {
    "key": "drpy_js_西瓜影院",
    "name": "影视 | 西瓜影院[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/西瓜影院.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E8%A5%BF%E7%93%9C%E5%BD%B1%E9%99%A2.js"
   },
   {
    "key": "drpy_js_蜥蜴影视",
    "name": "影视 | 蜥蜴影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/蜥蜴影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E8%9C%A5%E8%9C%B4%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_小狗影院",
    "name": "影视 | 小狗影院[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/小狗影院.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%B0%8F%E7%8B%97%E5%BD%B1%E9%99%A2.js"
   },
   {
    "key": "drpy_js_新视觉影视",
    "name": "影视 | 新视觉影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/新视觉影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E6%96%B0%E8%A7%86%E8%A7%89%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_星辰影院",
    "name": "影视 | 星辰影院[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/星辰.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E6%98%9F%E8%BE%B0.js"
   },
   {
    "key": "drpy_js_玄天",
    "name": "影视 | 玄天[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/玄天.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%8E%84%E5%A4%A9.js"
   },
   {
    "key": "drpy_js_映迷影院",
    "name": "影视 | 映迷影院[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/映迷影院.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E6%98%A0%E8%BF%B7%E5%BD%B1%E9%99%A2.js"
   },
   {
    "key": "drpy_js_中国人",
    "name": "影视 | 中国人[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/中国人.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E4%B8%AD%E5%9B%BD%E4%BA%BA.js"
   },
   {
    "key": "drpy_js_追剧迷",
    "name": "影视 | 追剧迷[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/追剧迷.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E8%BF%BD%E5%89%A7%E8%BF%B7.js"
   },
   {
    "key": "drpy_js_子子影视",
    "name": "影视 | 子子影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/子子影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%AD%90%E5%AD%90%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_大师兄影视",
    "name": "起飞 | 大师兄影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/大师兄影视.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%A4%A7%E5%B8%88%E5%85%84%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_华乐影院",
    "name": "起飞 | 华乐影院[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/华乐影院[飞].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%8D%8E%E4%B9%90%E5%BD%B1%E9%99%A2%5B%E9%A3%9E%5D.js"
   },
   {
    "key": "drpy_js_天天视频",
    "name": "起飞 | 天天视频[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/天天视频[飞].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%A4%A9%E5%A4%A9%E8%A7%86%E9%A2%91%5B%E9%A3%9E%5D.js"
   },
   {
    "key": "drpy_js_起飞影院",
    "name": "起飞 | 起飞影院[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/起飞影院.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E8%B5%B7%E9%A3%9E%E5%BD%B1%E9%99%A2.js"
   },
   {
    "key": "drpy_js_兰花影院",
    "name": "起飞 | 兰花影院[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/兰花影院.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%85%B0%E8%8A%B1%E5%BD%B1%E9%99%A2.js"
   },
   {
    "key": "drpy_js_胖虎",
    "name": "起飞 | 胖虎[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/胖虎.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E8%83%96%E8%99%8E.js"
   },
   {
    "key": "drpy_js_555影视[飞]",
    "name": "起飞 | 555影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/555影视[飞].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/555%E5%BD%B1%E8%A7%86%5B%E9%A3%9E%5D.js"
   },
   {
    "key": "drpy_js_if101[飞]",
    "name": "起飞 | if101[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/if101[飞].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/if101%5B%E9%A3%9E%5D.js"
   },
   {
    "key": "drpy_js_KUBO影视[飞]",
    "name": "起飞 | KUBO影视[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/KUBO影视[飞].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/KUBO%E5%BD%B1%E8%A7%86%5B%E9%A3%9E%5D.js"
   },
   {
    "key": "drpy_js_爱壹帆[飞]",
    "name": "起飞 | 爱壹帆[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/爱壹帆[飞].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%88%B1%E5%A3%B9%E5%B8%86%5B%E9%A3%9E%5D.js"
   },
   {
    "key": "drpy_js_独播库[飞]",
    "name": "起飞 | 独播库[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/独播库[飞].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E7%8B%AC%E6%92%AD%E5%BA%93%5B%E9%A3%9E%5D.js"
   },
   {
    "key": "drpy_js_欧乐影院[飞]",
    "name": "起飞 | 欧乐影院[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/欧乐影院[飞].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E6%AC%A7%E4%B9%90%E5%BD%B1%E9%99%A2%5B%E9%A3%9E%5D.js"
   },
   {
    "key": "drpy_js_小宝影院[飞]",
    "name": "起飞 | 小宝影院[js]",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "./js/小宝影院[飞].js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/%E5%B0%8F%E5%AE%9D%E5%BD%B1%E9%99%A2%5B%E9%A3%9E%5D.js"
   },
   {
    "key": "應用商店",
@@ -3013,21 +3013,21 @@
    "api": "csp_Market",
    "searchable": 0,
    "changeable": 0,
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/json/market.json"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/json/market.json"
   },
   {
    "key": "bb",
    "name": "配置接口完全免费",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/drpy.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/drpy.js"
   },
   {
    "key": "cc",
    "name": "请勿相信视频中任何广告",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/drpy.js"
+   "api": "https://xueyang1985.github.io/my/assets/gao/lib/drpy2.min.js",
+   "ext": "https://xueyang1985.github.io/my/assets/gao/js/drpy.js"
   },
   {
    "key": "csp_YGP",
@@ -3051,7 +3051,7 @@
    },
    "filterable": 1,
    "changeable": 0,
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/json/chuqiuyu.json"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/json/chuqiuyu.json"
   },
   {
    "key": "csp_xuexi",
@@ -3066,14 +3066,14 @@
    },
    "filterable": "1",
    "changeable": 0,
-   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/json/xuexi.json"
+   "ext": "https://xueyang1985.github.io/my/assets/gao/json/xuexi.json"
   },
   {
    "key": "88js",
    "name": " 88┃看球",
    "type": 3,
    "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
-   "ext": "https://notabug.org/fantaiying/ext/raw/main/88看球.js",
+   "ext": "https://notabug.org/fantaiying/ext/raw/main/88%E7%9C%8B%E7%90%83.js",
    "style": {
     "type": "list"
    },
@@ -3086,7 +3086,7 @@
    "name": " 310┃看球",
    "type": 3,
    "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
-   "ext": "https://notabug.org/fantaiying/ext/raw/main/310直播.js",
+   "ext": "https://notabug.org/fantaiying/ext/raw/main/310%E7%9B%B4%E6%92%AD.js",
    "style": {
     "type": "list"
    },
@@ -3112,7 +3112,7 @@
    "name": "酷奇┃MV",
    "type": 3,
    "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
-   "ext": "https://notabug.org/fantaiying/ext/raw/main/酷奇MV.js",
+   "ext": "https://notabug.org/fantaiying/ext/raw/main/%E9%85%B7%E5%A5%87MV.js",
    "style": {
     "type": "rect",
     "ratio": 1.597
@@ -3157,7 +3157,7 @@
    "name": "斗鱼┃直播",
    "type": 3,
    "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
-   "ext": "https://notabug.org/fantaiying/ext/raw/main/斗鱼直播.js",
+   "ext": "https://notabug.org/fantaiying/ext/raw/main/%E6%96%97%E9%B1%BC%E7%9B%B4%E6%92%AD.js",
    "style": {
     "type": "rect",
     "ratio": 1.755
@@ -3172,7 +3172,7 @@
    "name": "有声┃小说",
    "type": 3,
    "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
-   "ext": "https://notabug.org/fantaiying/ext/raw/main/有声小说吧.js",
+   "ext": "https://notabug.org/fantaiying/ext/raw/main/%E6%9C%89%E5%A3%B0%E5%B0%8F%E8%AF%B4%E5%90%A7.js",
    "style": {
     "type": "rect",
     "ratio": 1

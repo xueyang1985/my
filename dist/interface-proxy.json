@@ -1294,7 +1294,7 @@
    "name": "影视 | 低端[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/xueyang1985/my/refs/heads/main/assets/gao/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xueyang1985/my/refs/heads/main/assets/gao/js/ddys_d.js"
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/ddys_d.js"
   },
   {
    "key": "drpy_js_南瓜影视",
@@ -1308,7 +1308,7 @@
    "name": "影视 | Auete[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/xueyang1985/my/refs/heads/main/assets/gao/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xueyang1985/my/refs/heads/main/assets/gao/js/Auete.js"
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/Auete.js"
   },
   {
    "key": "drpy_js_cokemv",
@@ -1476,7 +1476,7 @@
    "name": "影视 | 爱迪影视[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/xueyang1985/my/refs/heads/main/assets/gao/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xueyang1985/my/refs/heads/main/assets/gao/js/%E7%88%B1%E8%BF%AA%E5%BD%B1%E8%A7%86.js"
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/%E7%88%B1%E8%BF%AA%E5%BD%B1%E8%A7%86.js"
   },
   {
    "key": "drpy_js_539影视",
@@ -1525,7 +1525,7 @@
    "name": "影视 | 18哈[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/xueyang1985/my/refs/heads/main/assets/gao/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xueyang1985/my/refs/heads/main/assets/gao/js/18%E5%93%88.js"
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/18%E5%93%88.js"
   },
   {
    "key": "drpy_js_567电影院",
@@ -1637,7 +1637,7 @@
    "name": "影视 | 首播影院[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/xueyang1985/my/refs/heads/main/assets/gao/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xueyang1985/my/refs/heads/main/assets/gao/js/%E9%A6%96%E6%92%AD%E5%BD%B1%E9%99%A2.js"
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/%E9%A6%96%E6%92%AD%E5%BD%B1%E9%99%A2.js"
   },
   {
    "key": "drpy_js_小白菜电影",
@@ -2072,7 +2072,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xueyang1985/my/refs/heads/main/assets/gao/js/6V%E6%96%B0%E7%89%88%5B%E7%A3%81%5D.js",
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/6V%E6%96%B0%E7%89%88%5B%E7%A3%81%5D.js",
    "timeout": 30
   },
   {
@@ -2241,7 +2241,7 @@
     "ratio": 1.333
    },
    "changeable": 0,
-   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xueyang1985/my/refs/heads/main/assets/gao/js/%E5%A5%BD%E8%B6%A3%E7%BD%91.js"
+   "ext": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js/%E5%A5%BD%E8%B6%A3%E7%BD%91.js"
   },
   {
    "key": "drpy_js_相声随身听",

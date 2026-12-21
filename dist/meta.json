@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-21T14:03:21+0800",
- "version": 10,
- "sha256": "4e476e0be09c7372866091f6983977786e3797af80d03b23efc4717b837159e6",
+ "updated_at": "2026-12-21T14:08:41+0800",
+ "version": 11,
+ "sha256": "e22d0b7361e7ee6c90729ac1c4be3e65f351f8cc0592d2807b8f081cb8edbb1e",
  "sites_total": 349,
  "sites_primary": 101,
  "spider": "https://xueyang1985.github.io/my/dist/spider.jar;md5;322eb74e7c0bb9d768e690f13ece6af1",
@@ -20,9 +20,9 @@
  },
  "assets": {
   "files": 232,
-  "mirrored": 231,
-  "failed": 1,
-  "bytes": 3081375
+  "mirrored": 224,
+  "failed": 8,
+  "bytes": 3023507
  },
  "sources_ok": [
   {

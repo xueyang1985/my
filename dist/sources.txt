@@ -1,4 +1,4 @@
-上游源状态（2026-12-21 14:03）
+上游源状态（2026-12-21 14:08）
 OK   [primary] 摸鱼主用一 www.y456y.com: https://www.y456y.com/ (101 站点)
 OK   [aggregate] 高天流云 js.json（drpy/路飞 JS 源）: https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json (298 站点)
 OK   [aggregate] 高天流云 0821.json（采集站）: https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0821.json (86 站点)
