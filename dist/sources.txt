@@ -1,7 +1,11 @@
-上游源状态（2026-12-21 14:10）
-OK   [primary] 摸鱼主用一 www.y456y.com: https://www.y456y.com/ (101 站点)
+上游源状态（2026-12-28 07:45）
+OK   [primary] 摸鱼主用一 www.y456y.com: https://www.y456y.com/ (100 站点)
+OK   [primary] 静态镜像 6800.kstore.vip/fish.json: https://6800.kstore.vip/fish.json (100 站点)
 OK   [aggregate] 高天流云 js.json（drpy/路飞 JS 源）: https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json (298 站点)
 OK   [aggregate] 高天流云 0821.json（采集站）: https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0821.json (86 站点)
+FAIL https://fish.y456y.com/: 拉取失败 http://fish.y456y.com/ -> HTTP 504
+FAIL https://xn--ihqu10cn4c.xn--ihq545aq7p.com/: 拉取失败 http://xn--ihqu10cn4c.xn--ihq545aq7p.com/ -> TimeoutError: timed out
+FAIL https://xn--ihqu10cn4c.xn--v4q818bf34b.cc/: 拉取失败 http://xn--ihqu10cn4c.xn--v4q818bf34b.cc/ -> TimeoutError: timed out
 
 合并明细：
   高天流云 js.json（drpy/路飞 JS 源）: +228 新增 / -65 csp不匹配 / -5 重复

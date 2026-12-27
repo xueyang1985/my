@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-21T14:10:15+0800",
- "version": 10,
- "sha256": "4e476e0be09c7372866091f6983977786e3797af80d03b23efc4717b837159e6",
- "sites_total": 349,
- "sites_primary": 101,
- "spider": "https://xueyang1985.github.io/my/dist/spider.jar;md5;322eb74e7c0bb9d768e690f13ece6af1",
- "spider_md5": "322eb74e7c0bb9d768e690f13ece6af1",
+ "updated_at": "2026-12-28T07:45:47+0800",
+ "version": 11,
+ "sha256": "b547b3daf3320026b1ab77f6ebeb7e74561aeb547b1eda10682eded71f29534c",
+ "sites_total": 348,
+ "sites_primary": 100,
+ "spider": "https://xueyang1985.github.io/my/dist/spider.jar;md5;d0f1cc355d1650c763568b79963658b8",
+ "spider_md5": "d0f1cc355d1650c763568b79963658b8",
  "merge": {
   "高天流云 js.json（drpy/路飞 JS 源）": {
    "added": 228,
@@ -29,7 +29,14 @@
    "id": "moyuer-main1",
    "name": "摸鱼主用一 www.y456y.com",
    "url": "https://www.y456y.com/",
-   "sites": 101,
+   "sites": 100,
+   "role": "primary"
+  },
+  {
+   "id": "kstore",
+   "name": "静态镜像 6800.kstore.vip/fish.json",
+   "url": "https://6800.kstore.vip/fish.json",
+   "sites": 100,
    "role": "primary"
   },
   {
@@ -47,7 +54,23 @@
    "role": "aggregate"
   }
  ],
- "sources_failed": [],
+ "sources_failed": [
+  {
+   "id": "moyuer-main2",
+   "url": "https://fish.y456y.com/",
+   "error": "拉取失败 http://fish.y456y.com/ -> HTTP 504"
+  },
+  {
+   "id": "moyuer-bak2",
+   "url": "https://xn--ihqu10cn4c.xn--ihq545aq7p.com/",
+   "error": "拉取失败 http://xn--ihqu10cn4c.xn--ihq545aq7p.com/ -> TimeoutError: timed out"
+  },
+  {
+   "id": "moyuer-bak3",
+   "url": "https://xn--ihqu10cn4c.xn--v4q818bf34b.cc/",
+   "error": "拉取失败 http://xn--ihqu10cn4c.xn--v4q818bf34b.cc/ -> TimeoutError: timed out"
+  }
+ ],
  "direct_urls": [
   "https://xueyang1985.github.io/my/dist/interface.json",
   "https://cdn.jsdelivr.net/gh/xueyang1985/my@main/dist/interface.json",

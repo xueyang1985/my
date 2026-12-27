@@ -2,10 +2,10 @@ name: update-interface
 
 # 每周一 03:00 UTC（= 北京时间周一 11:00）自动抓一次；手工也能点一下跑
 # GitHub 会在仓库连续 60 天没有提交时自动停用 scheduled workflow，
-# 所以脚本每次都会写 dist/heartbeat.json，保证每周至少有一个提交（保活）。
+# 所以脚本每次都会写 dist/heartbeat.json，保证每天至少有一个提交（保活）。
 on:
   schedule:
-    - cron: "0 3 * * 1"
+    - cron: "0 3 * * *"
   workflow_dispatch:
     inputs:
       check_all:
