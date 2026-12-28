@@ -1,64 +1,32 @@
 {
- "updated_at": "2026-12-28T07:45:47+0800",
- "version": 11,
- "sha256": "b547b3daf3320026b1ab77f6ebeb7e74561aeb547b1eda10682eded71f29534c",
- "sites_total": 348,
+ "updated_at": "2026-12-28T08:00:24+0800",
+ "version": 12,
+ "sha256": "839eb2c7fb443c563b82ca72a3bce06f28693e2fa0d0d7e1d5dcd14fc52ba717",
+ "sites_total": 100,
  "sites_primary": 100,
  "spider": "https://xueyang1985.github.io/my/dist/spider.jar;md5;d0f1cc355d1650c763568b79963658b8",
  "spider_md5": "d0f1cc355d1650c763568b79963658b8",
- "merge": {
-  "高天流云 js.json（drpy/路飞 JS 源）": {
-   "added": 228,
-   "skip_csp": 65,
-   "skip_dup": 5
-  },
-  "高天流云 0821.json（采集站）": {
-   "added": 20,
-   "skip_csp": 32,
-   "skip_dup": 34
-  }
- },
- "assets": {
-  "files": 232,
-  "mirrored": 231,
-  "failed": 1,
-  "bytes": 3081375
- },
+ "merge": {},
+ "assets": {},
  "sources_ok": [
-  {
-   "id": "moyuer-main1",
-   "name": "摸鱼主用一 www.y456y.com",
-   "url": "https://www.y456y.com/",
-   "sites": 100,
-   "role": "primary"
-  },
   {
    "id": "kstore",
    "name": "静态镜像 6800.kstore.vip/fish.json",
    "url": "https://6800.kstore.vip/fish.json",
    "sites": 100,
    "role": "primary"
-  },
-  {
-   "id": "gao-js",
-   "name": "高天流云 js.json（drpy/路飞 JS 源）",
-   "url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json",
-   "sites": 298,
-   "role": "aggregate"
-  },
-  {
-   "id": "gao-0821",
-   "name": "高天流云 0821.json（采集站）",
-   "url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0821.json",
-   "sites": 86,
-   "role": "aggregate"
   }
  ],
  "sources_failed": [
   {
+   "id": "moyuer-main1",
+   "url": "https://www.y456y.com/",
+   "error": "拉取失败 http://www.y456y.com/ -> TimeoutError: timed out"
+  },
+  {
    "id": "moyuer-main2",
    "url": "https://fish.y456y.com/",
-   "error": "拉取失败 http://fish.y456y.com/ -> HTTP 504"
+   "error": "拉取失败 http://fish.y456y.com/ -> TimeoutError: timed out"
   },
   {
    "id": "moyuer-bak2",
@@ -68,7 +36,7 @@
   {
    "id": "moyuer-bak3",
    "url": "https://xn--ihqu10cn4c.xn--v4q818bf34b.cc/",
-   "error": "拉取失败 http://xn--ihqu10cn4c.xn--v4q818bf34b.cc/ -> TimeoutError: timed out"
+   "error": "拉取失败 http://xn--ihqu10cn4c.xn--v4q818bf34b.cc/ -> HTTP 503"
   }
  ],
  "direct_urls": [

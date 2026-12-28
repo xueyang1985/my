@@ -40,26 +40,6 @@
       "role": "primary",
       "url": "https://6800.kstore.vip/fish.json",
       "enabled": true
-    },
-    {
-      "id": "gao-js",
-      "name": "高天流云 js.json（drpy/路飞 JS 源）",
-      "role": "aggregate",
-      "url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json",
-      "base": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/",
-      "fallback_url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
-      "fallback_base": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/",
-      "enabled": true
-    },
-    {
-      "id": "gao-0821",
-      "name": "高天流云 0821.json（采集站）",
-      "role": "aggregate",
-      "url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0821.json",
-      "base": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/",
-      "fallback_url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json",
-      "fallback_base": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/",
-      "enabled": true
     }
   ],
   "options": {
@@ -70,16 +50,8 @@
     "mirror_spider": true,
     "keep_history": 8,
     "dedupe_by": "key",
-    "aggregate_relrewrite": true,
     "heartbeat": true,
     "spider_base": "https://xueyang1985.github.io/my",
-    "mirror_assets": true,
-    "asset_prefixes": [
-      {
-        "prefix": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/",
-        "slug": "gao"
-      }
-    ],
     "variants": [
       {
         "file": "interface-proxy.json",
