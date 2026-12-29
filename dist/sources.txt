@@ -1,9 +1,5 @@
-上游源状态（2026-12-28 08:00）
-OK   [primary] 静态镜像 6800.kstore.vip/fish.json: https://6800.kstore.vip/fish.json (100 站点)
-FAIL https://www.y456y.com/: 拉取失败 http://www.y456y.com/ -> TimeoutError: timed out
-FAIL https://fish.y456y.com/: 拉取失败 http://fish.y456y.com/ -> TimeoutError: timed out
-FAIL https://xn--ihqu10cn4c.xn--ihq545aq7p.com/: 拉取失败 http://xn--ihqu10cn4c.xn--ihq545aq7p.com/ -> TimeoutError: timed out
-FAIL https://xn--ihqu10cn4c.xn--v4q818bf34b.cc/: 拉取失败 http://xn--ihqu10cn4c.xn--v4q818bf34b.cc/ -> HTTP 503
+上游源状态（2026-12-29 18:16）
+OK   [primary] 摸鱼主用一 www.y456y.com: https://www.y456y.com/ (100 站点)
 
 合并明细：
 

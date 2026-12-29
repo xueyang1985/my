@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T08:00:24+0800",
+ "updated_at": "2026-12-29T18:16:36+0800",
  "version": 12,
  "sha256": "839eb2c7fb443c563b82ca72a3bce06f28693e2fa0d0d7e1d5dcd14fc52ba717",
  "sites_total": 100,
@@ -10,35 +10,14 @@
  "assets": {},
  "sources_ok": [
   {
-   "id": "kstore",
-   "name": "静态镜像 6800.kstore.vip/fish.json",
-   "url": "https://6800.kstore.vip/fish.json",
+   "id": "moyuer-main1",
+   "name": "摸鱼主用一 www.y456y.com",
+   "url": "https://www.y456y.com/",
    "sites": 100,
    "role": "primary"
   }
  ],
- "sources_failed": [
-  {
-   "id": "moyuer-main1",
-   "url": "https://www.y456y.com/",
-   "error": "拉取失败 http://www.y456y.com/ -> TimeoutError: timed out"
-  },
-  {
-   "id": "moyuer-main2",
-   "url": "https://fish.y456y.com/",
-   "error": "拉取失败 http://fish.y456y.com/ -> TimeoutError: timed out"
-  },
-  {
-   "id": "moyuer-bak2",
-   "url": "https://xn--ihqu10cn4c.xn--ihq545aq7p.com/",
-   "error": "拉取失败 http://xn--ihqu10cn4c.xn--ihq545aq7p.com/ -> TimeoutError: timed out"
-  },
-  {
-   "id": "moyuer-bak3",
-   "url": "https://xn--ihqu10cn4c.xn--v4q818bf34b.cc/",
-   "error": "拉取失败 http://xn--ihqu10cn4c.xn--v4q818bf34b.cc/ -> HTTP 503"
-  }
- ],
+ "sources_failed": [],
  "direct_urls": [
   "https://xueyang1985.github.io/my/dist/interface.json",
   "https://cdn.jsdelivr.net/gh/xueyang1985/my@main/dist/interface.json",
