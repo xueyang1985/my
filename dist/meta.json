@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T18:07:58+0800",
+ "updated_at": "2026-12-31T17:59:49+0800",
  "version": 12,
  "sha256": "839eb2c7fb443c563b82ca72a3bce06f28693e2fa0d0d7e1d5dcd14fc52ba717",
  "sites_total": 100,
@@ -12,7 +12,7 @@
   {
    "id": "moyuer-main1",
    "name": "摸鱼主用一 www.y456y.com",
-   "url": "https://www.y456y.com/",
+   "url": "http://www.y456y.com/",
    "sites": 100,
    "role": "primary"
   }
