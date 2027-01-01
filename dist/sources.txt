@@ -1,5 +1,5 @@
-上游源状态（2026-12-31 17:59）
-OK   [primary] 摸鱼主用一 www.y456y.com: http://www.y456y.com/ (100 站点)
+上游源状态（2027-01-01 18:29）
+OK   [primary] 摸鱼主用一 www.y456y.com: https://www.y456y.com/ (100 站点)
 
 合并明细：
 
